@@ -12,12 +12,12 @@
 <meta property="og:description" content="Full Stack Developer y fundador de Owtli. Ecosistemas de IA para empresas, automatización y agentes.">
 <meta property="og:url" content="https://marcosbentivegna.com/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://marcosbentivegna.com/uploads/586F5100-90D7-4526-9999-94724352474A_1_105_c.jpeg">
+<meta property="og:image" content="https://marcosbentivegna.com/uploads/opt/marcos-naranja.jpg">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Marcos Bentivegna | AI-native Product Engineer &amp; Founder">
 <meta name="twitter:description" content="Full Stack Developer y fundador de Owtli. Automatización empresarial con IA.">
-<meta name="twitter:image" content="https://marcosbentivegna.com/uploads/586F5100-90D7-4526-9999-94724352474A_1_105_c.jpeg">
+<meta name="twitter:image" content="https://marcosbentivegna.com/uploads/opt/marcos-naranja.jpg">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {
@@ -51,476 +51,343 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="uploads/opt/marcos.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="uploads/opt/marcos-naranja.jpg">
 <script defer data-domain="marcosbentivegna.com" src="https://plausible.io/js/script.js"></script>
 <style>
-  /* ───────────── Tokens ───────────── */
+  /* Layout: portada azul con el nombre a todo el ancho y un panel de lo que está en producción;
+     debajo, proyectos como piezas editoriales (dos destacadas, cuatro en rejilla), experiencia como línea de tiempo, stack en columnas. */
   :root {
-    --paper: #f1ede4;
-    --paper-2: #e8e2d5;
-    --card: #fffdf8;
-    --ink: #15141a;
-    --ink-2: #34323b;
-    --muted: #5c5963;
-    --line: #15141a;
-    --shadow: #15141a;
-
+    --bg: #eef0f5;
+    --bg-2: #e1e6ef;
+    --surface: #ffffff;
+    --ink: #0d1322;
+    --ink-2: #39415a;
+    --muted: #4c5469;
+    --rule: rgba(13, 19, 34, .16);
+    --tag: #dde4f1;
     --blue: #1c3f7c;
-    --blue-2: #16336a;
     --blue-deep: #0d2247;
-    --blue-tint: #dde6f5;
-    --on-blue: #f6f2ea;
-    --on-blue-2: rgba(246, 242, 234, 0.76);
-    --on-blue-line: rgba(246, 242, 234, 0.22);
-
+    --on-blue: #f4f1ea;
+    --on-blue-2: rgba(244, 241, 234, .76);
+    --on-blue-rule: rgba(244, 241, 234, .2);
     --orange: #e86a0a;
-    --orange-text: #ff9d55;      /* naranja legible sobre azul */
-    --on-orange: #15141a;
-    --green-tint: #d4f2de;
-    --green-ink: #0d5a2e;
+    --orange-text: #b84d00;
+    --orange-on-blue: #ff9d55;
+    --live: #2fbf71;
 
-    --f-display: 'Syne', 'Arial Black', sans-serif;
-    --f-body: 'Space Grotesk', system-ui, sans-serif;
+    --f-display: 'Bricolage Grotesque', 'Arial Black', sans-serif;
+    --f-body: 'Instrument Sans', system-ui, sans-serif;
     --f-mono: 'JetBrains Mono', ui-monospace, monospace;
 
     --gutter: clamp(16px, 4.5vw, 56px);
-    --maxw: 1200px;
-    --bw: 3px;
     --nav-h: 64px;
-    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
-    color-scheme: light;
+    --maxw: 1180px;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #090e1a; --bg-2: #0f1626; --surface: #131c30;
+      --ink: #eceff6; --ink-2: #d3d8e6; --muted: #aab2c6;
+      --rule: rgba(236, 239, 246, .16); --tag: #1c2741;
+      --blue: #0f2348; --blue-deep: #081631;
+      --orange-text: #ff9d55;
+      color-scheme: dark;
+    }
   }
   :root[data-theme="dark"] {
-    --paper: #0b111e;
-    --paper-2: #111a2c;
-    --card: #141d31;
-    --ink: #eee9df;
-    --ink-2: #d2cdc3;
-    --muted: #a7a3a6;
-    --line: #e2dccf;
-    --shadow: #e86a0a;
-
-    --blue: #0f2348;
-    --blue-2: #13294f;
-    --blue-deep: #081631;
-    --blue-tint: #1e2c4a;
-    --green-tint: #173a27;
-    --green-ink: #7fe0a4;
+    --bg: #090e1a; --bg-2: #0f1626; --surface: #131c30;
+    --ink: #eceff6; --ink-2: #d3d8e6; --muted: #aab2c6;
+    --rule: rgba(236, 239, 246, .16); --tag: #1c2741;
+    --blue: #0f2348; --blue-deep: #081631;
+    --orange-text: #ff9d55;
     color-scheme: dark;
   }
 
-  /* ───────────── Base ───────────── */
   *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
+  html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 12px); }
   body {
-    margin: 0;
-    font-family: var(--f-body);
-    font-size: 16px;
-    line-height: 1.6;
-    background: var(--paper);
-    color: var(--ink);
-    overflow-x: clip;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    transition: background-color .3s, color .3s;
+    background: var(--bg); color: var(--ink);
+    font-family: var(--f-body); font-size: 17px; line-height: 1.6;
+    overflow-x: clip; -webkit-font-smoothing: antialiased;
   }
-  img { max-width: 100%; display: block; }
   a { color: inherit; text-decoration: none; }
   button { font: inherit; color: inherit; }
-  h1, h2, h3 { font-family: var(--f-display); font-weight: 800; margin: 0; text-wrap: balance; }
+  h1, h2, h3 { font-family: var(--f-display); margin: 0; text-wrap: balance; font-weight: 700; }
   p { margin: 0; text-wrap: pretty; }
-  ::selection { background: var(--orange); color: var(--on-orange); }
+  ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
   :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
-  html { scrollbar-color: var(--blue) var(--paper-2); }
-  ::-webkit-scrollbar { width: 12px; }
-  ::-webkit-scrollbar-track { background: var(--paper-2); }
-  ::-webkit-scrollbar-thumb { background: var(--blue); border: 3px solid var(--paper-2); }
-
-  .wrap { width: 100%; max-width: calc(var(--maxw) + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
-  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .skip { position: absolute; left: 12px; top: -60px; z-index: 1001; background: var(--orange); color: var(--on-orange); padding: 10px 16px; font-weight: 700; border: var(--bw) solid var(--line); }
-  .skip:focus { top: 12px; }
-  .icon { width: 1.1em; height: 1.1em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2.25; stroke-linecap: round; stroke-linejoin: round; }
+  ::selection { background: var(--orange); color: #0d1322; }
+  .icon { width: 1.1em; height: 1.1em; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .icon--fill { fill: currentColor; stroke: none; }
 
-  /* ───────────── Botones ───────────── */
+  .wrap {
+    width: 100%; max-width: calc(var(--maxw) + 2 * var(--gutter)); margin-inline: auto;
+    padding-left: max(var(--gutter), env(safe-area-inset-left, 0px));
+    padding-right: max(var(--gutter), env(safe-area-inset-right, 0px));
+  }
+
+  /* ───── Botones y enlaces ───── */
   .btn {
-    --sh: 4px;
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    min-height: 50px; padding: 12px 24px;
-    font-weight: 700; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase;
-    border: var(--bw) solid var(--line);
-    background: var(--card); color: var(--ink);
-    box-shadow: var(--sh) var(--sh) 0 var(--shadow);
-    cursor: pointer;
-    transition: transform .18s var(--ease-out), box-shadow .18s var(--ease-out), background-color .2s;
+    min-height: 50px; padding: 12px 22px; border-radius: 3px; border: 0;
+    font-weight: 600; font-size: 15px; cursor: pointer; background: var(--on-blue); color: #0d1322;
+    transition: transform .2s var(--ease), background-color .2s, color .2s, box-shadow .2s;
   }
-  .btn:hover { transform: translate(-2px, -2px); box-shadow: calc(var(--sh) + 2px) calc(var(--sh) + 2px) 0 var(--shadow); }
-  .btn:active { transform: translate(var(--sh), var(--sh)); box-shadow: 0 0 0 var(--shadow); transition-duration: .06s; }
-  .btn .icon { transition: transform .2s var(--ease-out); }
-  .btn:hover .icon--nudge { transform: translateX(3px); }
-  .btn:hover .icon--drop { transform: translateY(2px); }
-  .btn--orange { background: var(--orange); color: var(--on-orange); }
-  .btn--blue { background: var(--blue); color: var(--on-blue); }
-  .btn--ghost { background: transparent; color: var(--on-blue); border-color: var(--on-blue-line); box-shadow: none; }
-  .btn--ghost:hover { border-color: var(--on-blue); box-shadow: none; background: rgba(255,255,255,.06); transform: none; }
-  .btn--ghost:active { transform: translateY(1px); }
-  /* Sobre fondo azul, la sombra va siempre en tinta para que se lea */
-  .on-blue .btn:not(.btn--ghost) { border-color: #15141a; --shadow: #0a1430; }
-
-  /* ───────────── Nav ───────────── */
-  .nav {
-    position: fixed; inset: 0 0 auto 0; z-index: 1000;
-    height: var(--nav-h);
-    background: color-mix(in srgb, var(--paper) 92%, transparent);
-    backdrop-filter: saturate(1.4) blur(10px);
-    -webkit-backdrop-filter: saturate(1.4) blur(10px);
-    border-bottom: var(--bw) solid var(--line);
+  .btn:hover { transform: translateY(-2px); }
+  .btn--orange { background: var(--orange); color: #0d1322; }
+  .btn--orange:hover { background: #ff7d1f; }
+  .btn--ghost { background: transparent; color: var(--on-blue); box-shadow: inset 0 0 0 2px var(--on-blue-rule); }
+  .btn--ghost:hover { box-shadow: inset 0 0 0 2px var(--on-blue); }
+  .link {
+    display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 15px;
+    color: var(--orange-text); padding-bottom: 2px; border-bottom: 2px solid currentColor;
+    transition: gap .2s var(--ease);
   }
-  .nav__in { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
-  .logo { font-family: var(--f-display); font-weight: 800; font-size: 24px; letter-spacing: -0.03em; line-height: 1; }
-  .logo span { color: var(--orange); }
-  .nav__links { display: flex; align-items: center; gap: 34px; }
-  .nav__link { position: relative; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 0; }
-  .nav__link::after { content: ''; position: absolute; left: 0; right: 100%; bottom: 0; height: 3px; background: var(--orange); transition: right .25s var(--ease-out); }
-  .nav__link:hover::after, .nav__link[aria-current="true"]::after { right: 0; }
-  .nav__tools { display: flex; align-items: center; gap: 10px; }
-  .seg { display: inline-flex; border: 2px solid var(--line); }
-  .seg button { border: 0; background: transparent; padding: 6px 10px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; cursor: pointer; min-width: 38px; }
-  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-  .icon-btn { width: 40px; height: 40px; display: inline-grid; place-items: center; border: 2px solid var(--line); background: var(--card); cursor: pointer; box-shadow: 2px 2px 0 var(--shadow); transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out); }
-  .icon-btn:hover { transform: translate(-1px,-1px); box-shadow: 3px 3px 0 var(--shadow); }
-  .icon-btn:active { transform: translate(2px,2px); box-shadow: 0 0 0 var(--shadow); }
-  .icon-btn .icon { width: 18px; height: 18px; }
-  [data-theme="dark"] .i-sun, [data-theme="light"] .i-moon { display: none; }
-  .nav__cta { min-height: 42px; padding: 8px 18px; font-size: 13px; --sh: 3px; }
-  .nav__menu { display: none; }
-  .nav__menu span { display: block; width: 18px; height: 2px; background: currentColor; transition: transform .25s var(--ease-out), opacity .2s; }
-  .nav__menu span + span { margin-top: 4px; }
-  .nav.is-open .nav__menu span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
-  .nav.is-open .nav__menu span:nth-child(2) { opacity: 0; }
-  .nav.is-open .nav__menu span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+  .link:hover { gap: 11px; }
+  .on-blue .link { color: var(--orange-on-blue); }
 
-  /* ───────────── Hero ───────────── */
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tags li { font-size: 13px; font-weight: 500; padding: 3px 10px; border-radius: 3px; background: var(--tag); color: var(--ink-2); }
+  .on-blue .tags li { background: rgba(255, 255, 255, .1); color: var(--on-blue); }
+
+  .live { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+  .live::before { content: ''; width: 9px; height: 9px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 0 rgba(47, 191, 113, .55); animation: ping 2.6s var(--ease) infinite; }
+  .live--off::before { background: var(--muted); animation: none; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(47, 191, 113, .5); } 70%, 100% { box-shadow: 0 0 0 9px rgba(47, 191, 113, 0); } }
+
+  /* ───── Portada ───── */
   .hero {
-    position: relative;
-    background: var(--blue);
-    color: var(--on-blue);
-    padding-top: var(--nav-h);
-    border-bottom: var(--bw) solid var(--line);
-    overflow: hidden;
-    isolation: isolate;
+    background: var(--blue); color: var(--on-blue);
+    margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+    padding-top: env(safe-area-inset-top, 0px);
+    position: relative; isolation: isolate; overflow: hidden;
   }
-  .hero::before { /* retícula de puntos sutil */
+  .hero::before {
     content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    background-image: radial-gradient(rgba(255,255,255,.09) 1.2px, transparent 1.2px);
-    background-size: 28px 28px;
-    mask-image: linear-gradient(115deg, #000 10%, transparent 75%);
+    background:
+      linear-gradient(rgba(244, 241, 234, .05) 1px, transparent 1px) 0 0 / 56px 56px,
+      linear-gradient(90deg, rgba(244, 241, 234, .05) 1px, transparent 1px) 0 0 / 56px 56px;
+    mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 70%);
   }
+  .topbar {
+    position: fixed; inset: 0 0 auto 0; z-index: 50; color: var(--on-blue);
+    padding-top: env(safe-area-inset-top, 0px);
+    transition: background-color .35s, box-shadow .35s;
+  }
+  .topbar.is-solid { background: color-mix(in srgb, var(--blue-deep) 90%, transparent); backdrop-filter: blur(12px) saturate(1.3); -webkit-backdrop-filter: blur(12px) saturate(1.3); box-shadow: 0 1px 0 var(--on-blue-rule); }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: var(--nav-h); }
+  .logo { font-family: var(--f-display); font-weight: 800; font-size: 24px; letter-spacing: -.04em; line-height: 1; }
+  .logo span { color: var(--orange-on-blue); }
+  .nav__links { display: flex; align-items: center; gap: clamp(12px, 2.6vw, 30px); font-size: 15px; font-weight: 500; }
+  .nav__links a:not(.btn) { padding-block: 8px; opacity: .78; box-shadow: inset 0 -2px 0 transparent; transition: opacity .2s, box-shadow .25s var(--ease); }
+  .nav__links a:not(.btn):hover { opacity: 1; }
+  .nav__links a[aria-current="true"] { opacity: 1; box-shadow: inset 0 -2px 0 var(--orange); }
+  .nav__bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--orange); transform-origin: left center; transform: scaleX(var(--sp, 0)); opacity: 0; transition: opacity .3s; }
+  .topbar.is-solid .nav__bar { opacity: 1; }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 1001; background: var(--orange); color: #0d1322; padding: 10px 16px; font-weight: 700; border-radius: 3px; }
+  .skip:focus { top: 12px; }
+  .seg { display: inline-flex; padding: 2px; border-radius: 4px; background: rgba(255, 255, 255, .1); }
+  .seg button { border: 0; background: transparent; color: inherit; font-size: 12px; font-weight: 700; letter-spacing: .06em; padding: 6px 9px; border-radius: 3px; cursor: pointer; opacity: .75; min-width: 34px; }
+  .seg button:hover { opacity: 1; }
+  .seg button[aria-pressed="true"] { background: var(--on-blue); color: #0d1322; opacity: 1; }
+  .nav__tools { display: flex; align-items: center; gap: 10px; }
+  .theme-btn { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .1); cursor: pointer; transition: background-color .2s; }
+  .theme-btn:hover { background: rgba(255, 255, 255, .2); }
+  .theme-btn .icon { width: 18px; height: 18px; }
+  :root[data-theme="dark"] .i-sun { display: none; }
+  :root:not([data-theme="dark"]) .i-moon { display: none; }
+
   .hero__grid {
-    display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.8fr);
-    align-items: center; gap: clamp(32px, 6vw, 88px);
-    min-height: min(860px, calc(100svh - var(--nav-h) - 52px));
-    padding-block: clamp(48px, 8vw, 96px);
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 330px); gap: clamp(32px, 6vw, 88px);
+    align-items: start; padding-block: calc(var(--nav-h) + clamp(24px, 4vw, 48px)) clamp(48px, 6vw, 80px);
   }
   .hero__copy { container-type: inline-size; min-width: 0; }
-  .status {
-    display: inline-flex; align-items: center; gap: 10px;
-    font-size: 13px; font-weight: 600; color: var(--on-blue);
-    padding: 7px 14px 7px 12px; border: 2px solid var(--on-blue-line); background: rgba(255,255,255,.06);
-  }
-  .status__dot { width: 9px; height: 9px; border-radius: 50%; background: #4ade80; box-shadow: 0 0 0 0 rgba(74,222,128,.6); animation: ping 2.4s var(--ease-out) infinite; }
-  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(74,222,128,.55); } 70%, 100% { box-shadow: 0 0 0 9px rgba(74,222,128,0); } }
+  .hero__status { margin-bottom: 20px; color: var(--on-blue); }
   .hero__name {
-    margin: 26px 0 0;
-    font-size: min(9.2cqi, 6.6rem);
-    line-height: 0.92;
-    letter-spacing: -0.025em;
-    text-transform: uppercase;
+    font-weight: 800; font-size: min(15.5cqi, 9.5rem); line-height: .88; letter-spacing: -.045em;
+    font-variation-settings: 'opsz' 96;
   }
-  .hero__name > span { display: block; white-space: nowrap; }
-  .hero__name .l2 { color: var(--orange); }
-  .hero__role {
-    margin-top: 22px;
-    display: flex; flex-wrap: wrap; gap: 8px;
-  }
-  .chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 6px 12px; border: 2px solid var(--line); background: var(--card); color: var(--ink); line-height: 1.2; }
-  .on-blue .chip { border-color: #15141a; }
-  .chip--orange { background: var(--orange); color: var(--on-orange); }
-  .chip--blue { background: var(--blue); color: var(--on-blue); }
-  .chip--tint { background: var(--blue-tint); }
-  .chip--green { background: var(--green-tint); color: var(--green-ink); }
-  .chip--line { background: transparent; color: var(--on-blue); border-color: var(--on-blue-line); }
-  .hero__bio { margin-top: 26px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.65; color: var(--on-blue-2); max-width: 54ch; }
-  .hero__bio strong { color: var(--on-blue); font-weight: 700; }
-  .hero__ctas { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px; }
+  .hero__name span { display: block; }
+  .hero__name .l2 { margin-left: .08em; }
+  .hero__role { margin-top: 28px; font-family: var(--f-display); font-weight: 600; font-size: clamp(1.3rem, 2.4vw, 1.75rem); letter-spacing: -.02em; line-height: 1.2; color: var(--orange-on-blue); }
+  .hero__bio { margin-top: 14px; font-size: clamp(17px, 1.6vw, 19px); line-height: 1.65; color: var(--on-blue-2); max-width: 54ch; }
+  .hero__bio strong { color: var(--on-blue); font-weight: 600; }
+  .hero__ctas { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .portrait { margin: 0; padding-top: 6px; }
+  .portrait img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 0; border-radius: 3px; background: var(--orange); }
+  .portrait figcaption { margin-top: 10px; font-size: 14px; color: var(--on-blue-2); }
 
-  .hero__facts {
-    margin: 44px 0 0; padding: 22px 0 0;
-    border-top: 2px solid var(--on-blue-line);
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;
-  }
-  .hero__facts dt { font-family: var(--f-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--orange-text); }
-  .hero__facts dd { margin: 4px 0 0; font-weight: 600; font-size: 15px; line-height: 1.35; }
+  .board { border-top: 1px solid var(--on-blue-rule); background: color-mix(in srgb, var(--blue-deep) 55%, transparent); }
+  .fade { height: clamp(90px, 13vw, 180px); pointer-events: none; }
+  .fade--down { background: linear-gradient(to bottom, var(--blue), var(--bg)); margin-bottom: calc(-1 * clamp(36px, 5vw, 64px)); }
+  .fade--up { background: linear-gradient(to bottom, var(--bg), var(--blue)); margin-bottom: -1px; }
+  .board__in { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .board__item { padding: 22px 24px 24px 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; transition: background-color .2s; }
+  .board__item + .board__item { padding-left: 24px; border-left: 1px solid var(--on-blue-rule); }
+  .board__item h2 { font-size: 20px; letter-spacing: -.02em; }
+  .board__item p { font-size: 14px; color: var(--on-blue-2); }
+  .board__item .live { font-size: 13px; color: var(--on-blue); }
+  .board__item:hover h2 { color: var(--orange-on-blue); }
 
-  .portrait { position: relative; justify-self: end; width: 100%; max-width: 380px; padding: 0 18px 18px 0; }
-  .portrait__back { position: absolute; inset: 18px 0 0 18px; background: var(--orange); border: var(--bw) solid #15141a; }
-  .portrait__card { position: relative; border: var(--bw) solid #15141a; background: var(--blue-deep); transform: rotate(-1.5deg); transition: transform .5s var(--ease-out); }
-  .portrait:hover .portrait__card { transform: rotate(0deg) translate(-3px, -3px); }
-  .portrait__card img { width: 100%; aspect-ratio: 1 / 1.08; object-fit: cover; object-position: 50% 18%; background: #c9cdd6; }
-  .portrait__cap { padding: 14px 18px; border-top: var(--bw) solid #15141a; background: var(--blue-deep); }
-  .portrait__cap b { display: block; font-family: var(--f-display); font-size: 14px; letter-spacing: 0.02em; text-transform: uppercase; color: #f6f2ea; }
-  .portrait__cap span { font-size: 13px; color: rgba(246,242,234,.7); }
-  .sticker {
-    position: absolute; top: -14px; left: -22px; z-index: 2;
-    display: inline-flex; align-items: center; gap: 8px;
-    background: var(--paper); color: var(--ink);
-    border: var(--bw) solid #15141a; box-shadow: 3px 3px 0 #15141a;
-    padding: 8px 14px; font-weight: 700; font-size: 13px; letter-spacing: 0.04em;
-    transform: rotate(-6deg);
-  }
-  .sticker img { width: 24px; height: 24px; object-fit: cover; border: 2px solid #15141a; }
+  /* ───── Secciones ───── */
+  .section { padding-block: clamp(64px, 9vw, 116px); }
+  .section--alt { background: var(--bg-2); }
+  .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 40ch); gap: 12px 48px; align-items: end; margin-bottom: clamp(36px, 5vw, 64px); }
+  .sec-head h2 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: .95; letter-spacing: -.04em; font-weight: 800; }
+  .sec-head p { color: var(--muted); font-size: 17px; }
 
-  /* ───────────── Marquee ───────────── */
-  .marquee { overflow: hidden; border-bottom: var(--bw) solid var(--line); background: var(--orange); color: var(--on-orange); padding: 14px 0; }
-  .marquee--ink { background: #15141a; color: var(--orange); border-top: var(--bw) solid var(--line); }
-  .marquee__track { display: flex; width: max-content; animation: mq 48s linear infinite; }
-  .marquee--ink .marquee__track { animation-direction: reverse; animation-duration: 56s; }
-  .marquee:hover .marquee__track { animation-play-state: paused; }
-  .marquee__group { display: flex; align-items: center; flex-shrink: 0; }
-  .marquee__group span { font-family: var(--f-display); font-weight: 800; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; padding-inline: 18px; }
-  .marquee__group i { width: 8px; height: 8px; background: currentColor; transform: rotate(45deg); flex-shrink: 0; }
-  @keyframes mq { to { transform: translateX(-50%); } }
+  /* ── Proyectos ── */
+  .feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+  .feature + .feature { margin-top: clamp(56px, 8vw, 96px); }
+  .feature--flip .feature__media { order: 2; }
+  .media { display: block; overflow: hidden; border-radius: 4px; background: var(--bg-2); aspect-ratio: 16 / 10; }
+  .media img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .8s var(--ease); }
+  .media:hover img { transform: scale(1.03); }
+  .media--contain { background: #070b14; }
+  .media--contain img { object-fit: contain; object-position: center; }
+  .feature__text { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .feature__text h3 { font-size: clamp(2rem, 4vw, 3.1rem); letter-spacing: -.035em; line-height: 1; font-weight: 800; }
+  .feature__text > p { color: var(--ink-2); font-size: 17px; line-height: 1.65; }
+  .feature__text strong, .piece p strong { color: var(--ink); font-weight: 600; }
+  .points { display: grid; gap: 10px; }
+  .points li { position: relative; padding-left: 20px; font-size: 15px; color: var(--ink-2); line-height: 1.6; }
+  .points li::before { content: ''; position: absolute; left: 0; top: .6em; width: 8px; height: 8px; background: var(--orange); }
+  .facts { display: flex; gap: 32px; padding-block: 14px; border-block: 1px solid var(--rule); }
+  .facts dt { font-family: var(--f-mono); font-size: 11.5px; font-weight: 500; color: var(--muted); }
+  .facts dd { font-family: var(--f-display); font-weight: 700; font-size: 22px; letter-spacing: -.02em; }
+  .links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 4px; }
 
-  /* ───────────── Secciones ───────────── */
-  .section { padding-block: clamp(72px, 10vw, 128px); }
-  .section--blue { background: var(--blue); color: var(--on-blue); border-block: var(--bw) solid var(--line); }
-  .section-head { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); align-items: end; gap: 16px 48px; margin-bottom: clamp(40px, 6vw, 72px); }
-  .section-head h2 { font-size: clamp(1.9rem, 9.4vw, 4.75rem); line-height: 0.95; letter-spacing: -0.03em; }
-  .section-head h2 .dot { color: var(--orange); }
-  .section-head p { max-width: 46ch; justify-self: end; color: var(--muted); font-size: 17px; }
-  .section--blue .section-head p { color: var(--on-blue-2); }
+  .grid { margin-top: clamp(56px, 8vw, 96px); padding-top: clamp(40px, 5vw, 64px); border-top: 1px solid var(--rule); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 64px) clamp(24px, 4vw, 56px); }
+  .piece { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .piece h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); letter-spacing: -.03em; line-height: 1.05; font-weight: 800; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .piece h3 small { font-family: var(--f-body); font-size: 13px; font-weight: 600; letter-spacing: 0; color: var(--muted); }
+  .piece p { color: var(--ink-2); font-size: 16px; line-height: 1.65; }
+  .piece .tags { margin-top: auto; }
+  .piece .links { margin-top: 0; }
+  .piece--text { grid-column: 1 / -1; padding-top: clamp(28px, 4vw, 40px); border-top: 1px solid var(--rule); flex-direction: row; align-items: baseline; gap: 12px 40px; flex-wrap: wrap; justify-content: space-between; }
+  .piece--text > div:first-child { flex: 1 1 380px; display: flex; flex-direction: column; gap: 10px; }
+  .piece--text > div:last-child { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; flex: 0 1 auto; }
 
-  /* ── Experiencia (timeline) ── */
-  .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 28px; }
-  .tl { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 32px; align-items: start; }
-  .tl__when { position: sticky; top: calc(var(--nav-h) + 24px); padding-top: 22px; }
-  .tl__when time, .tl__when span { display: block; font-family: var(--f-mono); font-weight: 700; font-size: 13px; letter-spacing: 0.04em; color: var(--ink); }
-  .tl__when .now { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--on-orange); background: var(--orange); padding: 3px 8px; border: 2px solid var(--line); }
-  .card {
-    background: var(--card); border: var(--bw) solid var(--line);
-    box-shadow: 6px 6px 0 var(--shadow);
-  }
-  .tl__card { padding: clamp(22px, 3.4vw, 40px); }
-  .tl__top { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
-  .mark { width: 54px; height: 54px; flex-shrink: 0; display: grid; place-items: center; border: var(--bw) solid var(--line); font-family: var(--f-display); font-weight: 800; font-size: 18px; background: var(--blue); color: #f6f2ea; overflow: hidden; }
-  .mark img { width: 100%; height: 100%; object-fit: cover; }
-  .mark--orange { background: var(--orange); color: var(--on-orange); }
-  .tl__title { min-width: 0; flex: 1; }
-  .tl__title h3 { font-size: clamp(22px, 2.4vw, 28px); letter-spacing: -0.02em; line-height: 1.1; }
-  .tl__title h3 small { font-family: var(--f-body); font-weight: 500; font-size: 15px; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
-  .tl__role { margin-top: 4px; font-weight: 600; color: var(--ink-2); }
-  .tl__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
-  .tl__list { list-style: none; margin: 22px 0 0; padding: 22px 0 0; border-top: 2px dashed color-mix(in srgb, var(--line) 22%, transparent); display: grid; gap: 12px; }
-  .tl__list li { position: relative; padding-left: 24px; color: var(--ink-2); line-height: 1.7; max-width: 72ch; }
-  .tl__list li::before { content: ''; position: absolute; left: 0; top: .62em; width: 9px; height: 9px; background: var(--orange); border: 2px solid var(--line); }
-  .tl__list strong { color: var(--ink); font-weight: 700; }
-  .tl--feature .tl__card { box-shadow: 8px 8px 0 var(--orange); }
-  .tl--edu .tl__card { background: var(--blue-tint); }
+  /* ── Experiencia ── */
+  .timeline { display: grid; }
+  .tl { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 0 clamp(24px, 4vw, 56px); }
+  .tl__when { padding-top: 4px; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+  .tl__when time { display: block; font-family: var(--f-display); font-weight: 700; font-size: 19px; letter-spacing: -.02em; line-height: 1.2; color: var(--ink); }
+  .tl__when .now { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 3px; background: var(--orange); color: #0d1322; font-size: 13px; font-weight: 700; }
+  .tl__when .now .live { color: inherit; font-size: 13px; }
+  .tl__when .now .live::before { background: #0d1322; animation: none; }
+  .tl__body { position: relative; padding: 0 0 clamp(44px, 6vw, 72px) clamp(26px, 3.5vw, 44px); border-left: 2px solid var(--rule); min-width: 0; --p: 0; }
+  .tl:last-child .tl__body { padding-bottom: 0; }
+  .tl__body::after { content: ''; position: absolute; left: -2px; top: 0; width: 2px; height: calc(var(--p) * 100%); background: var(--orange); }
+  .tl__body::before { content: ''; position: absolute; left: -9px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 2px solid var(--rule); z-index: 1; transition: background-color .3s, border-color .3s, box-shadow .3s; }
+  .tl.is-reached .tl__body::before { background: var(--orange); border-color: var(--orange); box-shadow: 0 0 0 6px color-mix(in srgb, var(--orange) 24%, transparent); }
+  .tl.is-reached .tl__when time { color: var(--orange-text); }
+  .tl h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; line-height: 1.05; font-weight: 800; }
+  .tl h3 small { font-family: var(--f-body); font-weight: 500; font-size: 15px; letter-spacing: 0; color: var(--muted); }
+  .tl__role { margin-top: 6px; font-weight: 600; color: var(--ink-2); }
+  .tl .points { margin-top: 18px; max-width: 70ch; }
+  .tl .points strong { color: var(--ink); font-weight: 600; }
+  .tl .tags { margin-top: 14px; }
 
-  /* ── Proyectos (bento) ── */
-  .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 24px; }
-  .proj { display: flex; flex-direction: column; min-width: 0; color: var(--ink); border-color: #15141a; transition: transform .25s var(--ease-out), box-shadow .25s var(--ease-out); --shadow: #0a1430; }
-  .proj:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--orange); }
-  .proj--half { grid-column: span 3; }
-  .proj--feature { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: var(--blue-deep); color: var(--on-blue); box-shadow: 8px 8px 0 var(--orange); }
-  .proj__media { position: relative; overflow: hidden; border-bottom: var(--bw) solid #15141a; aspect-ratio: 16 / 9; background: var(--paper-2); }
-  .proj--feature .proj__media { aspect-ratio: auto; min-height: 340px; border-bottom: 0; border-right: var(--bw) solid #15141a; }
-  .proj__media img { width: 100%; height: 100%; object-fit: cover; object-position: top center; transition: transform .7s var(--ease-out); }
-  .proj:hover .proj__media img { transform: scale(1.04); }
-  .proj__body { padding: clamp(22px, 3vw, 34px); display: flex; flex-direction: column; gap: 14px; flex: 1; }
-  .proj__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
-  .proj h3 { font-size: clamp(22px, 2.3vw, 30px); letter-spacing: -0.02em; line-height: 1.05; }
-  .proj--feature h3 { font-size: clamp(24px, 3.4vw, 44px); }
-  .proj h3 { min-width: 0; overflow-wrap: break-word; }
-  .proj p { color: var(--muted); font-size: 15.5px; line-height: 1.7; }
-  .proj--feature p { color: var(--on-blue-2); font-size: 17px; }
-  .proj__foot { margin-top: auto; padding-top: 16px; border-top: 2px solid color-mix(in srgb, currentColor 14%, transparent); display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
-  .tags li { font-size: 12px; font-weight: 700; padding: 4px 10px; border: 2px solid var(--line); background: var(--paper); }
-  .proj--feature .tags li { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.28); color: #f6f2ea; }
-  .link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; border-bottom: 3px solid var(--orange); padding-bottom: 2px; white-space: nowrap; transition: gap .2s var(--ease-out), color .2s; }
-  .link:hover { gap: 10px; }
-  .proj--feature .link { color: var(--orange-text); border-color: var(--orange-text); }
-  .proj__stretch::after { content: ''; position: absolute; inset: 0; z-index: 1; }
-  .proj { position: relative; }
-  .proj .link { position: relative; z-index: 2; }
-  .proj--oss { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
-  .proj--oss .proj__media { display: grid; place-items: center; background: #15141a; color: #f6f2ea; aspect-ratio: auto; border-bottom: 0; border-right: var(--bw) solid #15141a; }
-  .proj--dark .proj__media { display: grid; place-items: center; background: #15141a; color: #f6f2ea; }
-  .proj--dark .oss .chip { border-color: #f6f2ea; }
-  .oss { display: grid; justify-items: center; gap: 14px; text-align: center; padding: 24px; }
-  .oss svg { width: 56px; height: 56px; }
-  .oss b { font-family: var(--f-display); font-size: 22px; letter-spacing: -0.01em; }
-  .oss .chip { border-color: #f6f2ea; }
-
-  .proj__points { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-  .proj__points li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.6; color: var(--on-blue-2); }
-  .proj__points li::before { content: ''; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; background: var(--orange); border: 2px solid #15141a; }
-  .proj__points strong { color: #f6f2ea; }
-  .proj__facts { margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 0; border: 2px solid rgba(255,255,255,.22); }
-  .proj__facts > div { flex: 1 1 0; min-width: 0; padding: 10px 14px; }
-  .proj__facts > div + div { border-left: 2px solid rgba(255,255,255,.22); }
-  .proj__facts dt { font-family: var(--f-mono); font-size: 10.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--orange-text); }
-  .proj__facts dd { margin: 2px 0 0; font-family: var(--f-display); font-weight: 800; font-size: 18px; color: #f6f2ea; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .proj__media img.proj__img--contain { object-fit: contain; object-position: center; background: #070b14; }
-  .proj__media:has(.proj__img--contain) { background: #070b14; }
-  .proj:hover .proj__media img.proj__img--contain { transform: scale(1.02); }
-  .proj--lead { grid-template-columns: minmax(0, 1fr); }
-  .proj--lead .proj__media { aspect-ratio: 2 / 1; min-height: 0; border-right: 0; border-bottom: var(--bw) solid #15141a; }
-  .proj--lead .proj__media img.proj__img--contain { object-fit: cover; }
-  .proj--lead .proj__body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
-  .proj__main, .proj__side { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-  .proj--lead .proj__foot { margin-top: 0; }
-  .proj__note { font-family: var(--f-mono); font-size: 12px; font-weight: 700; letter-spacing: .04em; color: rgba(246,242,234,.6); }
-    display: grid; place-items: center; padding: 20px; border: 2px solid rgba(246,242,234,.22);
-    background:
-      linear-gradient(rgba(246,242,234,.05) 1px, transparent 1px) 0 0 / 24px 24px,
-      linear-gradient(90deg, rgba(246,242,234,.05) 1px, transparent 1px) 0 0 / 24px 24px,
-      var(--blue);
-  }
-
-  /* ── Stack (ficha técnica) ── */
-  .spec { border: var(--bw) solid var(--line); background: var(--card); box-shadow: 6px 6px 0 var(--shadow); }
-  .spec__row { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 24px; padding: 24px clamp(20px, 3vw, 36px); align-items: start; }
-  .spec__row + .spec__row { border-top: 2px solid var(--line); }
-  .spec__row h3 { font-family: var(--f-body); font-weight: 700; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase; padding-top: 6px; }
-  .spec__row--hot { background: var(--orange); color: var(--on-orange); }
-  .spec__row--hot .tags li { background: #fffdf8; color: #15141a; border-color: #15141a; }
-  .spec .tags li { font-size: 13.5px; padding: 6px 12px; }
-  .langs { display: flex; flex-wrap: wrap; gap: 10px 28px; list-style: none; padding: 0; margin: 0; }
-  .langs li { display: flex; align-items: baseline; gap: 10px; font-weight: 600; font-size: 16px; padding-top: 4px; }
-  .langs small { font-family: var(--f-mono); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  /* ── Stack ── */
+  .stack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(32px, 4vw, 48px) clamp(24px, 4vw, 56px); }
+  .stack h3 { font-family: var(--f-body); font-size: 15px; font-weight: 700; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 2px solid var(--ink); }
+  .stack ul { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .stack li { font-size: 16px; color: var(--ink-2); }
+  .stack__ai { grid-column: 1 / -1; align-items: start; background: var(--blue); color: var(--on-blue); padding: clamp(24px, 3.5vw, 40px); border-radius: 4px; display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 16px 40px; }
+  .stack__ai h3 { border: 0; padding: 0; margin: 0; font-family: var(--f-display); font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.03em; line-height: 1.05; font-weight: 800; }
+  .stack__ai ul { gap: 8px; }
+  .stack__ai li { background: rgba(255, 255, 255, .1); color: var(--on-blue); padding: 4px 12px; border-radius: 3px; font-size: 15px; font-weight: 500; }
+  .langs { display: grid; gap: 6px; }
+  .langs li { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .langs small { font-size: 14px; color: var(--muted); }
 
   /* ── Contacto ── */
-  .contact { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 88px); align-items: start; }
-  .contact h2 { font-size: clamp(2.4rem, 11vw, 6rem); line-height: 0.92; letter-spacing: -0.035em; }
-  .contact h2 span { color: var(--orange); }
-  .contact__desc { margin-top: 24px; font-size: 18px; color: var(--on-blue-2); max-width: 46ch; }
-  .mailbox { margin-top: 34px; display: flex; flex-wrap: wrap; align-items: stretch; border: var(--bw) solid #15141a; background: var(--blue-deep); box-shadow: 6px 6px 0 var(--orange); }
-  .mailbox a { flex: 1 1 260px; min-width: 0; padding: 18px 22px; font-weight: 700; font-size: clamp(17px, 2.2vw, 24px); overflow-wrap: anywhere; display: flex; align-items: center; gap: 12px; color: #f6f2ea; }
-  .mailbox a:hover { color: var(--orange-text); }
-  .mailbox button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; border: 0; border-left: var(--bw) solid #15141a; background: var(--orange); color: var(--on-orange); padding: 0 22px; min-height: 60px; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: background-color .2s; }
-  .mailbox button:hover { background: #ff7f22; }
-  .mailbox button.is-done { background: #4ade80; }
-  .contact__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
-  .cl { display: flex; align-items: center; gap: 18px; padding: 18px 22px; background: var(--card); color: var(--ink); border: var(--bw) solid #15141a; box-shadow: 5px 5px 0 #0a1430; transition: transform .18s var(--ease-out), box-shadow .18s var(--ease-out); min-width: 0; }
-  .cl:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--orange); }
-  .cl:active { transform: translate(5px, 5px); box-shadow: 0 0 0 #0a1430; }
-  .cl__ic { width: 46px; height: 46px; flex-shrink: 0; display: grid; place-items: center; border: 2px solid #15141a; background: var(--blue); color: #f6f2ea; }
-  .cl__ic .icon { width: 20px; height: 20px; }
-  .cl--orange .cl__ic { background: var(--orange); color: #15141a; }
-  .cl__txt { min-width: 0; }
-  .cl__txt small { display: block; font-family: var(--f-mono); font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-  .cl__txt b { display: block; font-size: 16px; overflow-wrap: anywhere; }
-  .cl > .icon { margin-left: auto; opacity: .5; transition: opacity .2s, transform .2s var(--ease-out); }
-  .cl:hover > .icon { opacity: 1; transform: translate(2px, -2px); }
+  .contact { background: var(--blue); color: var(--on-blue); }
+  .contact__in { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 88px); align-items: start; padding-block: clamp(40px, 6vw, 72px) clamp(72px, 10vw, 128px); }
+  .contact h2 { font-size: clamp(3rem, 11vw, 7.5rem); letter-spacing: -.05em; line-height: .88; font-weight: 800; }
+  .contact h2 span { color: var(--orange-on-blue); }
+  .contact__desc { margin-top: 24px; font-size: 18px; color: var(--on-blue-2); max-width: 44ch; }
+  .mailbox { margin-top: 30px; display: flex; flex-wrap: wrap; border-radius: 3px; background: var(--blue-deep); overflow: hidden; }
+  .mailbox a { flex: 1 1 250px; min-width: 0; padding: 18px 22px; display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: clamp(16px, 2vw, 21px); overflow-wrap: anywhere; }
+  .mailbox a:hover { color: var(--orange-on-blue); }
+  .mailbox button { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--orange); color: #0d1322; padding: 0 22px; min-height: 58px; font-weight: 700; font-size: 14px; cursor: pointer; transition: background-color .2s; }
+  .mailbox button:hover { background: #ff7d1f; }
+  .mailbox button.is-done { background: var(--live); }
+  .clist { display: grid; }
+  .cl { display: flex; align-items: center; gap: 18px; padding: 20px 0; border-top: 1px solid var(--on-blue-rule); transition: padding .25s var(--ease); }
+  .clist li:last-child .cl { border-bottom: 1px solid var(--on-blue-rule); }
+  .cl:hover { padding-left: 12px; }
+  .cl__ic { width: 44px; height: 44px; flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; background: rgba(255, 255, 255, .1); }
+  .cl__ic .icon { width: 19px; height: 19px; }
+  .cl small { display: block; font-size: 13px; color: var(--on-blue-2); }
+  .cl b { display: block; font-size: 17px; font-weight: 600; overflow-wrap: anywhere; }
+  .cl > .icon { margin-left: auto; opacity: .55; transition: opacity .2s, transform .2s var(--ease); }
+  .cl:hover > .icon { opacity: 1; color: var(--orange-on-blue); transform: translate(2px, -2px); }
 
-  /* ── Footer ── */
-  .footer { background: var(--blue-deep); color: rgba(246,242,234,.72); border-top: var(--bw) solid var(--line); padding-block: 26px; font-size: 14px; }
-  .footer__in { display: flex; align-items: center; justify-content: space-between; gap: 16px 28px; flex-wrap: wrap; }
-  .footer .logo { color: #f6f2ea; font-size: 20px; }
-  .footer nav { display: flex; gap: 22px; flex-wrap: wrap; }
-  .footer a:hover { color: var(--orange-text); }
+  .footer { background: var(--blue); color: var(--on-blue-2); font-size: 14px; }
+  .footer__in { border-top: 1px solid var(--on-blue-rule); display: flex; align-items: center; justify-content: space-between; gap: 14px 28px; flex-wrap: wrap; padding-block: 24px; }
+  .footer .logo { color: var(--on-blue); font-size: 20px; }
+  .footer nav { display: flex; gap: 22px; }
+  .footer a:hover { color: var(--orange-on-blue); }
 
-  /* ───────────── Reveal (solo con JS y sin reduced-motion) ───────────── */
   @media (prefers-reduced-motion: no-preference) {
-    .js [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .8s var(--ease-out), transform .8s var(--ease-out); transition-delay: var(--d, 0s); }
-    .js [data-reveal].is-in { opacity: 1; transform: none; }
-    .hero__copy > *, .portrait { animation: rise .9s var(--ease-out) both; }
-    .hero__copy > :nth-child(2) { animation-delay: .06s; }
-    .hero__copy > :nth-child(3) { animation-delay: .14s; }
-    .hero__copy > :nth-child(4) { animation-delay: .2s; }
-    .hero__copy > :nth-child(5) { animation-delay: .26s; }
-    .hero__copy > :nth-child(6) { animation-delay: .32s; }
-    .portrait { animation-delay: .18s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+    .js .rv { opacity: .35; transform: translateY(34px); transition: opacity .9s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+    .js .rv.in { opacity: 1; transform: none; }
+  }
+
+  /* ───── Entrada de la portada: el único movimiento propio ───── */
+  @media (prefers-reduced-motion: no-preference) {
+    .hero__name span { animation: rise 1s var(--ease) both; }
+    .hero__name .l2 { animation-delay: .1s; }
+    .hero__copy > :not(h1), .portrait { animation: fade .9s var(--ease) .3s both; }
+    @keyframes rise { from { transform: translateY(40%); opacity: 0; } to { transform: none; opacity: 1; } }
+    @keyframes fade { from { transform: translateY(14px); opacity: 0; } to { transform: none; opacity: 1; } }
   }
   @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
-    .marquee__track { animation: none; }
+    *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
   }
 
-  /* ───────────── Responsive ───────────── */
-  @media (max-width: 1080px) {
-    .nav__links { gap: 22px; }
-    .tl { grid-template-columns: 130px minmax(0, 1fr); gap: 22px; }
-    .spec__row { grid-template-columns: 200px minmax(0, 1fr); }
-  }
-  @media (max-width: 920px) {
-    :root { --nav-h: 60px; }
-    .nav__menu { display: inline-grid; }
-    .nav__links {
-      position: fixed; inset: var(--nav-h) 0 0 0;
-      flex-direction: column; align-items: stretch; gap: 0;
-      padding: 12px var(--gutter) 32px;
-      background: var(--paper);
-      border-top: var(--bw) solid var(--line);
-      opacity: 0; visibility: hidden; transform: translateY(-8px);
-      transition: opacity .25s var(--ease-out), transform .25s var(--ease-out), visibility .25s;
-      overflow-y: auto;
-    }
-    .nav.is-open .nav__links { opacity: 1; visibility: visible; transform: none; }
-    .nav__link { font-family: var(--f-display); font-size: 30px; letter-spacing: -0.02em; text-transform: none; padding: 16px 0; border-bottom: 2px solid color-mix(in srgb, var(--line) 15%, transparent); }
-    .nav__link::after { display: none; }
-    .nav__links .nav__cta { margin-top: 24px; min-height: 54px; font-size: 15px; }
-    .nav__tools .nav__cta { display: none; }
-
-    .hero__grid { grid-template-columns: 1fr; min-height: 0; }
-    .portrait { justify-self: start; max-width: 340px; margin-left: 14px; }
-    .section-head { grid-template-columns: 1fr; }
-    .section-head p { justify-self: start; }
-    .proj--feature { grid-template-columns: minmax(0, 1fr); }
-    .proj--feature .proj__media { min-height: 0; aspect-ratio: 16 / 9; border-right: 0; border-bottom: var(--bw) solid #15141a; }
-    .contact { grid-template-columns: 1fr; }
-    .proj--lead .proj__body { grid-template-columns: minmax(0, 1fr); }
-    .proj--lead .proj__media { aspect-ratio: 16 / 10; }
-  }
-  @media (min-width: 921px) {
-    .nav__links .nav__cta { display: none; }
+  /* ───── Responsive ───── */
+  @media (max-width: 960px) {
+    .hero__grid { grid-template-columns: minmax(0, 1fr); }
+    .portrait { width: 100%; max-width: 380px; }
+    .board__in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .board__item:nth-child(3) { padding-left: 0; border-left: 0; }
+    .board__item:nth-child(n+3) { border-top: 1px solid var(--on-blue-rule); }
+    .sec-head { grid-template-columns: 1fr; }
+    .feature, .feature--flip { grid-template-columns: minmax(0, 1fr); }
+    .feature--flip .feature__media { order: 0; }
+    .stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stack__ai { grid-template-columns: 1fr; }
+    .contact__in { grid-template-columns: 1fr; }
   }
   @media (max-width: 720px) {
-    .tl { grid-template-columns: 1fr; gap: 10px; }
-    .tl__when { position: static; padding-top: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-    .tl__when .now { margin-top: 0; }
-    .bento { grid-template-columns: 1fr; gap: 20px; }
-    .proj--half { grid-column: auto; }
-    .proj--oss { grid-template-columns: minmax(0, 1fr); }
-    .proj--oss .proj__media { aspect-ratio: 16 / 9; border-right: 0; border-bottom: var(--bw) solid #15141a; }
-    .spec__row { grid-template-columns: 1fr; gap: 12px; }
-    .spec__row h3 { padding-top: 0; }
+    .nav__links a.hide-s { display: none; }
+    .grid { grid-template-columns: 1fr; }
+    .tl { grid-template-columns: 1fr; }
+    .tl__when { flex-direction: row; align-items: center; gap: 12px; padding: 0 0 12px 0; }
+    .tl__body { padding-bottom: 36px; }
+    .tl__body { padding-left: 20px; }
+    .tl__body::before { top: 6px; }
+    .stack { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
-    .hero__facts { grid-template-columns: 1fr; gap: 14px; }
-    .hero__facts > div { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
-    .hero__facts dd { margin: 0; text-align: right; }
+    .nav__links a.hide-xs { display: none; }
+    .nav__links { gap: 12px; }
+    .nav__tools { gap: 8px; }
+  }
+  @media (max-width: 520px) {
+    .portrait { max-width: none; }
     .hero__ctas .btn { flex: 1 1 100%; }
-    .btn { min-height: 54px; }
-    .card, .spec { box-shadow: 4px 4px 0 var(--shadow); }
-    .tl--feature .tl__card { box-shadow: 5px 5px 0 var(--orange); }
-    .proj--feature { box-shadow: 5px 5px 0 var(--orange); }
-    .proj__facts dd { font-size: 14px; white-space: normal; }
-    .proj__facts > div { padding: 8px 10px; }
-    .proj:hover { transform: none; }
-    .sticker { left: -10px; font-size: 12px; }
-    .portrait { max-width: 250px; }
-    .tl__top { gap: 12px; }
-    .mark { width: 46px; height: 46px; font-size: 16px; }
-    .mailbox button { flex: 1 1 100%; border-left: 0; border-top: var(--bw) solid #15141a; justify-content: center; min-height: 52px; }
-    .cl { padding: 14px 16px; gap: 14px; }
-    .cl__ic { width: 40px; height: 40px; }
-    .seg button { padding: 6px 8px; min-width: 34px; }
+    .board__item { padding-right: 12px; }
+    .board__item + .board__item { padding-left: 14px; }
+    .board__item:nth-child(3) { padding-left: 0; }
+    .board__item h2 { font-size: 17px; }
+    .mailbox button { flex: 1 1 100%; justify-content: center; }
+    .facts { gap: 20px; }
   }
 </style>
 </head>
@@ -530,7 +397,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3.5 6 8.5 7 8.5-7"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h4l1.6 4.4-2.3 1.5a11 11 0 0 0 6.3 6.3l1.5-2.3 4.4 1.6v4a1.5 1.5 0 0 1-1.6 1.5C10.6 19.9 4.1 13.4 3.5 5.1A1.5 1.5 0 0 1 5 3.5Z"/></symbol>
@@ -543,378 +410,274 @@
   </defs>
 </svg>
 
-<!-- ═════════════ NAV ═════════════ -->
-<header class="nav" id="nav">
-  <div class="wrap nav__in">
-    <a href="#top" class="logo" aria-label="Marcos Bentivegna, inicio">MB<span>.</span></a>
-
-    <nav class="nav__links" id="nav-links" aria-label="Principal">
-      <a class="nav__link" href="#experiencia" data-i18n="nav.exp">Experiencia</a>
-      <a class="nav__link" href="#proyectos" data-i18n="nav.proj">Proyectos</a>
-      <a class="nav__link" href="#stack" data-i18n="nav.stack">Stack</a>
-      <a class="nav__link" href="https://github.com/MarcosBentivegna" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn--blue nav__cta" href="#contacto" data-i18n="nav.contact">Contacto</a>
-    </nav>
-
-    <div class="nav__tools">
-      <div class="seg" role="group" aria-label="Idioma / Language">
-        <button type="button" data-lang="es" aria-pressed="true">ES</button>
-        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+<!-- ═════════ NAV ═════════ -->
+<header class="topbar on-blue" id="topbar">
+  <div class="wrap">
+    <nav class="nav" aria-label="Principal">
+      <a href="#top" class="logo" aria-label="Marcos Bentivegna, inicio">MB<span>.</span></a>
+      <div class="nav__links">
+        <a href="#proyectos" data-i18n="nav.proj">Proyectos</a>
+        <a href="#experiencia" data-i18n="nav.exp">Experiencia</a>
+        <a href="#stack" class="hide-s" data-i18n="nav.stack">Stack</a>
+        <a href="#contacto" class="hide-xs" data-i18n="nav.contact">Contacto</a>
+        <div class="nav__tools">
+          <div class="seg" role="group" aria-label="Idioma / Language">
+            <button type="button" data-lang="es" aria-pressed="true">ES</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="theme-btn" id="theme-btn" aria-label="Cambiar tema claro u oscuro">
+            <svg class="icon i-sun"><use href="#i-sun"/></svg>
+            <svg class="icon i-moon"><use href="#i-moon"/></svg>
+          </button>
+        </div>
       </div>
-      <button type="button" class="icon-btn" id="theme-btn" aria-label="Cambiar tema claro/oscuro">
-        <svg class="icon i-sun"><use href="#i-sun"/></svg>
-        <svg class="icon i-moon"><use href="#i-moon"/></svg>
-      </button>
-      <a class="btn btn--blue nav__cta" href="#contacto" data-i18n="nav.contact">Contacto</a>
-      <button type="button" class="icon-btn nav__menu" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
+    </nav>
+  </div>
+  <span class="nav__bar" aria-hidden="true"></span>
+</header>
+
+<!-- ═════════ PORTADA ═════════ -->
+<section class="hero on-blue" id="top" aria-labelledby="hero-name">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="live hero__status" data-i18n="hero.status">Abierto a proyectos y colaboraciones</p>
+        <h1 class="hero__name" id="hero-name" aria-label="Marcos Bentivegna"><span aria-hidden="true">Marcos</span><span class="l2" aria-hidden="true">Bentivegna</span></h1>
+        <p class="hero__role" data-i18n="hero.role">AI-native Product Engineer y fundador de Owtli</p>
+        <p class="hero__bio" data-i18n="hero.bio" data-html>Construyo <strong>Owtli Impulsa</strong>, un SaaS donde las empresas crean automatizaciones hablando con una IA, y <strong>Owtli Acta</strong>, el diagnóstico y plan para cumplir la Ley de IA europea. Ingeniero informático, desde Alicante.</p>
+        <div class="hero__ctas">
+          <a class="btn" href="#proyectos"><span data-i18n="hero.cta1">Ver proyectos</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--orange" href="uploads/cv-marcos-bentivegna.pdf" download="CV_Marcos_Bentivegna.pdf"><span data-i18n="hero.cta2">Descargar CV</span><svg class="icon"><use href="#i-download"/></svg></a>
+          <a class="btn btn--ghost" href="#contacto" data-i18n="hero.cta3">Escríbeme</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="uploads/opt/marcos-naranja.jpg" alt="Retrato de Marcos Bentivegna" width="1000" height="1000" fetchpriority="high">
+        <figcaption data-i18n="hero.cap">Imagen generada con IA</figcaption>
+      </figure>
     </div>
   </div>
-</header>
+
+  <div class="board">
+    <div class="wrap board__in">
+      <a class="board__item" href="#proyectos"><span class="live" data-i18n="tag.prod">En producción</span><h2>Owtli Impulsa</h2><p data-i18n="b.impulsa">Automatizaciones con IA, v3.32</p></a>
+      <a class="board__item" href="#proyectos"><span class="live" data-i18n="tag.prod">En producción</span><h2>Owtli Acta</h2><p data-i18n="b.acta">Ley de IA europea, desde oct 2026</p></a>
+      <a class="board__item" href="#proyectos"><span class="live" data-i18n="tag.prod">En producción</span><h2>EneccDubai</h2><p data-i18n="b.enecc">Web con la API de Airbnb</p></a>
+      <a class="board__item" href="#proyectos"><span class="live live--off" data-i18n="tag.oss">Código abierto</span><h2>skill-pocket</h2><p data-i18n="b.sp">Skills de IA en tu navegador</p></a>
+    </div>
+  </div>
+</section>
+<div class="fade fade--down" aria-hidden="true"></div>
 
 <main id="main">
 
-<!-- ═════════════ HERO ═════════════ -->
-<section class="hero on-blue" id="top" aria-labelledby="hero-name">
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <p class="status"><span class="status__dot" aria-hidden="true"></span><span data-i18n="hero.status">Abierto a proyectos y colaboraciones</span></p>
+<!-- ═════════ PROYECTOS ═════════ -->
+<section class="section" id="proyectos" aria-labelledby="proj-title">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="proj-title" data-i18n="proj.title">Proyectos</h2>
+      <p data-i18n="proj.lead">Productos en producción, clientes reales y algo de código abierto.</p>
+    </header>
 
-      <h1 class="hero__name" id="hero-name" aria-label="Marcos Bentivegna">
-        <span class="l1" aria-hidden="true">Marcos</span>
-        <span class="l2" aria-hidden="true">Bentivegna</span>
-      </h1>
-
-      <div class="hero__role">
-        <span class="chip chip--orange">AI-native Product Engineer</span>
-        <span class="chip chip--line" data-i18n="hero.chip2">IA y automatización</span>
-        <span class="chip chip--line" data-i18n="hero.chip3">Ingeniero informático</span>
+    <article class="feature">
+      <a class="media feature__media" href="https://acta.owtli.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/acta.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+      <div class="feature__text">
+        <span class="live" data-i18n="tag.prod">En producción</span>
+        <h3>Owtli Acta</h3>
+        <p data-i18n="proj.acta" data-html>Diagnóstico gratuito de la <strong>Ley de IA europea</strong> para pymes y plan Cumple de pago: inventario y riesgo de cada herramienta, política de uso, formación del art. 4 y dossier de evidencias, con IA y pagos integrados.</p>
+        <ul class="points">
+          <li data-i18n="proj.acta.p1" data-html><strong>Diagnóstico gratuito</strong> con informe: inventario de las herramientas de IA del equipo y el riesgo de cada una.</li>
+          <li data-i18n="proj.acta.p2" data-html><strong>Acta Guarda</strong>, extensión para Chrome y Edge: avisa al pegar datos personales en webs de IA y los sustituye por marcas que se restauran en la respuesta.</li>
+          <li data-i18n="proj.acta.p3" data-html>Suscripción con política de uso, <strong>formación del art. 4</strong> y dossier de evidencias, con pagos en Stripe y purgado automático de datos.</li>
+        </ul>
+        <dl class="facts">
+          <div><dt data-i18n="f.plans">Planes</dt><dd>3</dd></div>
+          <div><dt data-i18n="f.ext">Extensión</dt><dd>MV3</dd></div>
+          <div><dt data-i18n="f.since">Desde</dt><dd data-i18n="f.since.acta">Oct 2026</dd></div>
+        </dl>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Cloudflare</li><li>Supabase</li><li>Stripe</li><li>DeepSeek</li></ul>
+        <div class="links"><a class="link" href="https://acta.owtli.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
       </div>
+    </article>
 
-      <p class="hero__bio" data-i18n="hero.bio" data-html>Fundador de <strong>Owtli</strong>. Construyo <strong>Owtli Impulsa</strong>, un SaaS donde las empresas crean automatizaciones hablando con una IA, y <strong>Owtli Acta</strong>, el diagnóstico y plan para cumplir la Ley de IA europea.</p>
-
-      <div class="hero__ctas">
-        <a class="btn" href="#proyectos"><span data-i18n="hero.cta1">Ver proyectos</span><svg class="icon icon--nudge"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn--orange" href="uploads/cv-marcos-bentivegna.pdf" download="CV_Marcos_Bentivegna.pdf"><span data-i18n="hero.cta2">Descargar CV</span><svg class="icon icon--drop"><use href="#i-download"/></svg></a>
-        <a class="btn btn--ghost" href="#contacto" data-i18n="hero.cta3">Escríbeme</a>
+    <article class="feature feature--flip">
+      <a class="media media--contain feature__media" href="https://impulsa.owtli.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/impulsa.jpg" alt="" width="1600" height="960" loading="lazy"></a>
+      <div class="feature__text">
+        <span class="live" data-i18n="tag.prod">En producción</span>
+        <h3>Owtli Impulsa</h3>
+        <p data-i18n="proj.impulsa.short" data-html>SaaS de automatización para empresas: describes lo que necesitas y la automatización se forma <strong>hablando con un asistente de IA</strong> que la genera, la ensaya y la repara. Corre sobre <strong>Owtli Runner</strong>, un motor propio que sustituyó a n8n.</p>
+        <ul class="tags"><li>React</li><li>TypeScript</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li><li>Stripe</li></ul>
+        <div class="links"><a class="link" href="https://impulsa.owtli.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
       </div>
+    </article>
 
-      <dl class="hero__facts">
-        <div><dt data-i18n="fact.now">Ahora</dt><dd data-i18n="fact.now.v">Construyendo Owtli</dd></div>
-        <div><dt data-i18n="fact.base">Base</dt><dd>Alicante, España</dd></div>
-        <div><dt data-i18n="fact.edu">Formación</dt><dd data-i18n="fact.edu.v">Ing. Informática · UA</dd></div>
-      </dl>
+    <div class="grid">
+      <article class="piece">
+        <a class="media" href="https://github.com/MarcosBentivegna/skill-pocket" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/skill-pocket.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <h3>skill-pocket <small data-i18n="tag.oss">Código abierto</small></h3>
+        <p data-i18n="proj.skillpocket" data-html>Extensión de Chrome que guarda tus <strong>skills de IA</strong> en una biblioteca local y las inserta en ChatGPT, Claude y Gemini. Parser de <strong>SKILL.md</strong>, variables, búsqueda, sugerencias locales y un adaptador por sitio. Sin servidor, cuenta ni telemetría.</p>
+        <ul class="tags"><li>TypeScript</li><li>Chrome MV3</li><li>Vitest</li><li>Playwright</li></ul>
+        <div class="links"><a class="link" href="https://github.com/MarcosBentivegna/skill-pocket" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
+      </article>
+
+      <article class="piece">
+        <a class="media" href="https://vivecodea.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/vivecodea.jpg" alt="" width="1600" height="900" loading="lazy"></a>
+        <h3>ViveCodea <small data-i18n="tag.community">Comunidad</small></h3>
+        <p data-i18n="proj.vive" data-html>Comunidad de gente que <strong>programa con IA</strong>: quedadas presenciales en Alicante y Valencia y sesiones online. Web con Astro, bot de Discord, newsletter y automatización de contenido, sobre <strong>Cloudflare y Supabase</strong>.</p>
+        <ul class="tags"><li>Astro</li><li>Tailwind</li><li>Cloudflare</li><li>Supabase</li><li>Discord</li><li>Node.js</li></ul>
+        <div class="links"><a class="link" href="https://vivecodea.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
+      </article>
+
+      <article class="piece">
+        <a class="media" href="https://www.eneccdubai.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/enecc.jpg" alt="" width="1400" height="764" loading="lazy"></a>
+        <h3>EneccDubai <small data-i18n="tag.prod">En producción</small></h3>
+        <p data-i18n="proj.enecc">Web para una inmobiliaria de Dubái con la API de Airbnb integrada: sincroniza propiedades, disponibilidad y reservas en un solo sitio.</p>
+        <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Airbnb API</li></ul>
+        <div class="links"><a class="link" href="https://www.eneccdubai.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
+      </article>
+
+      <article class="piece">
+        <a class="media" href="https://github.com/MarcosBentivegna/reels-autopublish" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/cienagayoro.jpg" alt="" width="1080" height="560" loading="lazy"></a>
+        <h3>Ciénaga y Oro <small data-i18n="tag.archived">Archivado</small></h3>
+        <p data-i18n="proj.cyo" data-html>Cuenta de filosofía en Instagram, TikTok y YouTube con publicación diaria <strong>automatizada de punta a punta</strong>: generación con IA, montaje, programación y limpieza, con comprobaciones previas a cada lote. <strong>11,1K seguidores</strong> y <strong>621.789 visualizaciones en 90 días</strong>. Los módulos reutilizables son código abierto.</p>
+        <ul class="tags"><li>Python</li><li>ffmpeg</li><li>Playwright</li><li>Gemini</li><li>Buffer API</li></ul>
+        <div class="links"><a class="link" href="https://github.com/MarcosBentivegna/reels-autopublish" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
+      </article>
+
+      <article class="piece piece--text">
+        <div>
+          <h3>Tauri + n8n Starter <small data-i18n="tag.template">Plantilla, licencia MIT</small></h3>
+          <p data-i18n="proj.tauri">Plantilla de app de escritorio que integra Tauri (Rust) con n8n para ejecutar automatizaciones en local, con los flujos reflejados en un frontend React.</p>
+        </div>
+        <div>
+          <ul class="tags"><li>Tauri / Rust</li><li>React</li><li>TypeScript</li><li>n8n</li><li>Docker</li></ul>
+          <div class="links"><a class="link" href="https://github.com/MarcosBentivegna" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
+        </div>
+      </article>
     </div>
-
-    <figure class="portrait" style="margin:0">
-      <div class="portrait__back" aria-hidden="true"></div>
-      <span class="sticker"><img src="uploads/opt/owtli-logo.jpg" alt="" width="24" height="24"><span data-i18n="hero.sticker">Fundador · Owtli</span></span>
-      <div class="portrait__card">
-        <img src="uploads/opt/marcos.jpg" alt="Retrato de Marcos Bentivegna" width="720" height="720" fetchpriority="high">
-        <figcaption class="portrait__cap"><b>Marcos Bentivegna Adrián</b><span>AI-native Product Engineer · Founder</span></figcaption>
-      </div>
-    </figure>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__group"><span>Automatización con IA</span><i></i><span>n8n</span><i></i><span>LLMs</span><i></i><span>RAG</span><i></i><span>AI Agents</span><i></i><span>DeepSeek</span><i></i><span>WhatsApp API</span><i></i><span>Vapi Voice AI</span><i></i><span>Twilio</span><i></i><span>Stripe</span><i></i><span>Supabase</span><i></i><span>Docker</span><i></i><span>Next.js</span><i></i></div>
-    <div class="marquee__group"><span>Automatización con IA</span><i></i><span>n8n</span><i></i><span>LLMs</span><i></i><span>RAG</span><i></i><span>AI Agents</span><i></i><span>DeepSeek</span><i></i><span>WhatsApp API</span><i></i><span>Vapi Voice AI</span><i></i><span>Twilio</span><i></i><span>Stripe</span><i></i><span>Supabase</span><i></i><span>Docker</span><i></i><span>Next.js</span><i></i></div>
-  </div>
-</div>
-
-<!-- ═════════════ EXPERIENCIA ═════════════ -->
+<!-- ═════════ EXPERIENCIA ═════════ -->
 <section class="section" id="experiencia" aria-labelledby="exp-title">
   <div class="wrap">
-    <header class="section-head" data-reveal>
-      <h2 id="exp-title"><span data-i18n="exp.title">Experiencia</span><span class="dot">.</span></h2>
+    <header class="sec-head">
+      <h2 id="exp-title" data-i18n="exp.title">Experiencia</h2>
       <p data-i18n="exp.lead">De cofundar una startup a construir la mía: arquitectura, producto y clientes, todo a la vez.</p>
     </header>
 
     <ol class="timeline">
-      <li class="tl tl--feature" data-reveal>
-        <div class="tl__when"><time datetime="2026-02" data-i18n="exp.owtli.when">Feb 2026 – hoy</time><span class="now"><span data-i18n="now">Actual</span></span></div>
-        <article class="card tl__card">
-          <div class="tl__top">
-            <div class="mark"><img src="uploads/opt/owtli-logo.jpg" alt="" width="54" height="54"></div>
-            <div class="tl__title">
-              <h3>Owtli</h3>
-              <p class="tl__role" data-i18n="exp.owtli.role">Fundador y desarrollador full stack</p>
-            </div>
-          </div>
-          <div class="tl__tags"><span class="chip chip--blue" data-i18n="exp.owtli.b1">Startup propia</span><span class="chip chip--tint" data-i18n="exp.owtli.b2">IA · Automatización</span></div>
-          <ul class="tl__list">
+      <li class="tl tl--now">
+        <div class="tl__when"><time datetime="2026-02" data-i18n="exp.owtli.when">Feb 2026 a hoy</time><span class="now"><span class="live" data-i18n="now">Actual</span></span></div>
+        <div class="tl__body">
+          <h3>Owtli</h3>
+          <p class="tl__role" data-i18n="exp.owtli.role">Fundador y desarrollador full stack</p>
+          <ul class="points">
             <li data-i18n="exp.owtli.p1" data-html>Fundé <strong>Owtli</strong> tras adquirir íntegramente Mimetria y reorientarla hacia soluciones de <strong>IA para empresas</strong>, con la privacidad de sus datos como prioridad.</li>
             <li data-i18n="exp.owtli.p2" data-html>Lancé <strong>Owtli Impulsa</strong> (en producción, v3.32): automatizaciones que se crean conversando y corren sobre <strong>Owtli Runner</strong>, un motor propio que diseñé para sustituir a n8n.</li>
             <li data-i18n="exp.owtli.p5" data-html>Construí <strong>Owtli Acta</strong> (en producción), el producto de entrada para la Ley de IA europea: un diagnóstico gratuito y un plan de pago con inventario, política de uso, formación y dossier de evidencias.</li>
             <li data-i18n="exp.owtli.p3" data-html>Responsable de la <strong>arquitectura técnica</strong>, el producto y la relación con clientes, compaginándolo con Ingeniería Informática.</li>
           </ul>
-        </article>
+        </div>
       </li>
 
-      <li class="tl" data-reveal>
-        <div class="tl__when"><time datetime="2025-11">Nov 2025 – Feb 2026</time></div>
-        <article class="card tl__card">
-          <div class="tl__top">
-            <div class="mark" aria-hidden="true">M</div>
-            <div class="tl__title">
-              <h3>Mimetria <small data-i18n="exp.mim.evo">→ evolucionó a Owtli</small></h3>
-              <p class="tl__role" data-i18n="exp.mim.role">Cofundador y desarrollador full stack · Alicante</p>
-            </div>
-          </div>
-          <ul class="tl__list">
+      <li class="tl">
+        <div class="tl__when"><time datetime="2025-11" data-i18n="exp.mim.when">Nov 2025 a Feb 2026</time></div>
+        <div class="tl__body">
+          <h3>Mimetria <small data-i18n="exp.mim.evo">evolucionó a Owtli</small></h3>
+          <p class="tl__role" data-i18n="exp.mim.role">Cofundador y desarrollador full stack, Alicante</p>
+          <ul class="points">
             <li data-i18n="exp.mim.p1" data-html>Cofundé Mimetria con dos socios para <strong>unificar CRMs, bases de datos y herramientas corporativas</strong> en medianas y grandes empresas, con despliegues de <strong>Google Workspace</strong> y <strong>Google Cloud Admin Console</strong>.</li>
             <li data-i18n="exp.mim.p2" data-html>Desarrollé <strong>EneccDubai</strong>, nuestro primer cliente real, y la landing corporativa con panel de administración para proyectos y blog orientado a SEO.</li>
             <li data-i18n="exp.mim.p3" data-html>En febrero de 2026, cuando los socios decidieron no continuar, <strong>adquirí el proyecto</strong> y lo relancé como Owtli.</li>
           </ul>
-        </article>
+        </div>
       </li>
 
-      <li class="tl" data-reveal>
-        <div class="tl__when"><time datetime="2025-06">Jun – Sep 2025</time></div>
-        <article class="card tl__card">
-          <div class="tl__top">
-            <div class="mark mark--orange" aria-hidden="true">K</div>
-            <div class="tl__title">
-              <h3>Khronodesk</h3>
-              <p class="tl__role" data-i18n="exp.khr.role">Proyecto personal · cerrado</p>
-            </div>
-          </div>
-          <ul class="tl__list">
+      <li class="tl">
+        <div class="tl__when"><time datetime="2025-06" data-i18n="exp.khr.when">Jun a Sep 2025</time></div>
+        <div class="tl__body">
+          <h3>Khronodesk</h3>
+          <p class="tl__role" data-i18n="exp.khr.role">Proyecto personal, cerrado</p>
+          <ul class="points">
             <li data-i18n="exp.khr.p1" data-html>SaaS con <strong>IA</strong> que convertía DMs de WhatsApp e Instagram en reservas para negocios locales, mediante <strong>WhatsApp Business API</strong> (Baileys), con confirmaciones y recordatorios automáticos.</li>
           </ul>
-        </article>
+        </div>
       </li>
 
-      <li class="tl tl--edu" data-reveal>
-        <div class="tl__when"><time datetime="2022">2022 – 2027</time></div>
-        <article class="card tl__card">
-          <div class="tl__top">
-            <div class="mark" aria-hidden="true">UA</div>
-            <div class="tl__title">
-              <h3>Universidad de Alicante</h3>
-              <p class="tl__role" data-i18n="exp.ua.role">Grado en Ingeniería Informática</p>
-            </div>
-          </div>
-          <div class="tl__tags"><span class="chip chip--orange" data-i18n="exp.ua.b1">Especialidad: Ingeniería del Software</span></div>
-          <ul class="tl__list">
-            <li data-i18n="exp.ua.p1" data-html>Itinerario de Ingeniería del Software (2025–2026): <strong>arquitectura</strong>, sistemas distribuidos, metodologías ágiles, calidad e ingeniería de requisitos.</li>
+      <li class="tl">
+        <div class="tl__when"><time datetime="2022" data-i18n="exp.ua.when">2022 a 2027</time></div>
+        <div class="tl__body">
+          <h3>Universidad de Alicante</h3>
+          <p class="tl__role" data-i18n="exp.ua.role">Grado en Ingeniería Informática, especialidad en Ingeniería del Software</p>
+          <ul class="points">
+            <li data-i18n="exp.ua.p1" data-html>Itinerario de Ingeniería del Software (2025 a 2026): <strong>arquitectura</strong>, sistemas distribuidos, metodologías ágiles, calidad e ingeniería de requisitos.</li>
             <li data-i18n="exp.ua.p2" data-html>Roles de <strong>liderazgo</strong> en los proyectos de la carrera, aplicando <strong>SCRUM</strong> y coordinando equipos de desarrollo.</li>
           </ul>
-        </article>
+        </div>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- ═════════════ PROYECTOS ═════════════ -->
-<section class="section section--blue on-blue" id="proyectos" aria-labelledby="proj-title">
-  <div class="wrap">
-    <header class="section-head" data-reveal>
-      <h2 id="proj-title"><span data-i18n="proj.title">Proyectos</span><span class="dot">.</span></h2>
-      <p data-i18n="proj.lead">Productos en producción, clientes reales y algo de código abierto.</p>
-    </header>
-
-    <div class="bento">
-      <article class="card proj proj--feature proj--lead" data-reveal>
-        <div class="proj__media"><img src="uploads/opt/acta.jpg" alt="Portada de Owtli Acta: «Tu equipo ya usa IA. ¿Está en regla?»" width="1600" height="900" loading="lazy"></div>
-        <div class="proj__body">
-          <div class="proj__main">
-          <div class="proj__head">
-            <h3>Owtli Acta</h3>
-            <span class="chip chip--orange"><span class="status__dot" aria-hidden="true"></span><span data-i18n="tag.prod">En producción</span></span>
-          </div>
-          <p data-i18n="proj.acta" data-html>Diagnóstico gratuito de la <strong>Ley de IA europea</strong> para pymes y plan Cumple de pago: inventario y riesgo de cada herramienta, política de uso, formación del art. 4 y dossier de evidencias, con IA y pagos integrados.</p>
-          <ul class="proj__points">
-            <li data-i18n="proj.acta.p1" data-html><strong>Diagnóstico gratuito</strong> con informe: inventario de las herramientas de IA del equipo y el riesgo de cada una.</li>
-            <li data-i18n="proj.acta.p2" data-html><strong>Acta Guarda</strong>, extensión para Chrome y Edge: avisa al pegar datos personales en webs de IA y los sustituye por marcas que se restauran en la respuesta.</li>
-            <li data-i18n="proj.acta.p3" data-html>Suscripción con política de uso, <strong>formación del art. 4</strong> y dossier de evidencias, con pagos en Stripe y purgado automático de datos.</li>
-          </ul>
-          </div>
-          <div class="proj__side">
-          <dl class="proj__facts">
-            <div><dt data-i18n="f.plans">Planes</dt><dd>3</dd></div>
-            <div><dt data-i18n="f.ext">Extensión</dt><dd>MV3</dd></div>
-            <div><dt data-i18n="f.since">Desde</dt><dd data-i18n="f.since.acta">Oct 2026</dd></div>
-          </dl>
-          <div class="proj__foot">
-            <ul class="tags"><li>React</li><li>TypeScript</li><li>Cloudflare</li><li>Supabase</li><li>Stripe</li><li>DeepSeek</li></ul>
-            <a class="link proj__stretch" href="https://acta.owtli.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="card proj proj--half" data-reveal>
-        <div class="proj__media"><img src="uploads/opt/impulsa.jpg" alt="Portada de Owtli Impulsa: «Tu empresa, orquestada por IA»" width="1600" height="960" loading="lazy" class="proj__img--contain"></div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>Owtli Impulsa</h3><span class="chip chip--green" data-i18n="tag.prod">En producción</span></div>
-          <p data-i18n="proj.impulsa.short" data-html>SaaS de automatización para empresas: describes lo que necesitas y la automatización se forma <strong>hablando con un asistente de IA</strong> que la genera, la ensaya y la repara. Corre sobre <strong>Owtli Runner</strong>, un motor propio que sustituyó a n8n.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>React</li><li>TypeScript</li><li>Supabase</li><li>Cloudflare</li><li>Playwright</li><li>Stripe</li></ul>
-            <a class="link proj__stretch" href="https://impulsa.owtli.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card proj proj--half" data-reveal>
-        <div class="proj__media"><img src="uploads/opt/skill-pocket.jpg" alt="skill-pocket: biblioteca local de skills para ChatGPT, Claude y Gemini" width="1600" height="900" loading="lazy"></div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>skill-pocket</h3><span class="chip chip--tint" data-i18n="tag.oss">Open source</span></div>
-          <p data-i18n="proj.skillpocket" data-html>Extensión de Chrome que guarda tus <strong>skills de IA</strong> en una biblioteca local y las inserta en ChatGPT, Claude y Gemini. Parser de <strong>SKILL.md</strong>, variables, búsqueda, sugerencias locales y un adaptador por sitio. Sin servidor, cuenta ni telemetría.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>TypeScript</li><li>Chrome MV3</li><li>Vitest</li><li>Playwright</li></ul>
-            <a class="link proj__stretch" href="https://github.com/MarcosBentivegna/skill-pocket" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card proj proj--half" data-reveal style="--d:.08s">
-        <div class="proj__media"><img src="uploads/opt/vivecodea.jpg" alt="Portada de ViveCodea: sesiones de trabajo para quienes programan con IA" width="1600" height="900" loading="lazy"></div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>ViveCodea</h3><span class="chip chip--tint" data-i18n="tag.community">Comunidad</span></div>
-          <p data-i18n="proj.vive" data-html>Comunidad de gente que <strong>programa con IA</strong>: quedadas presenciales en Alicante y Valencia y sesiones online. Web con Astro, bot de Discord, newsletter y automatización de contenido, sobre <strong>Cloudflare y Supabase</strong>.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>Astro</li><li>Tailwind</li><li>Cloudflare</li><li>Supabase</li><li>Discord</li><li>Node.js</li></ul>
-            <a class="link proj__stretch" href="https://vivecodea.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card proj proj--half" data-reveal>
-        <div class="proj__media"><img src="uploads/opt/enecc.jpg" alt="Web de EneccDubai" width="1400" height="764" loading="lazy"></div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>EneccDubai</h3><span class="chip chip--green" data-i18n="tag.prod">En producción</span></div>
-          <p data-i18n="proj.enecc">Web para una inmobiliaria de Dubái con la API de Airbnb integrada: sincroniza propiedades, disponibilidad y reservas en un solo sitio.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Airbnb API</li></ul>
-            <a class="link proj__stretch" href="https://www.eneccdubai.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <article class="card proj proj--half" data-reveal style="--d:.08s">
-        <div class="proj__media"><img src="uploads/opt/cienagayoro.jpg" alt="Reels de Ciénaga y Oro en Instagram con 24K, 7.033 y 7.185 visualizaciones" width="1080" height="560" loading="lazy"></div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>Ciénaga y Oro</h3><span class="chip chip--tint" data-i18n="tag.archived">Archivado</span></div>
-          <p data-i18n="proj.cyo" data-html>Cuenta de filosofía en Instagram, TikTok y YouTube con publicación diaria <strong>automatizada de punta a punta</strong>: generación con IA, montaje, programación y limpieza, con comprobaciones previas a cada lote. <strong>11,1K seguidores</strong> y <strong>621.789 visualizaciones en 90 días</strong>. Los módulos reutilizables son código abierto.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>Python</li><li>ffmpeg</li><li>Playwright</li><li>Gemini</li><li>Buffer API</li></ul>
-            <a class="link proj__stretch" href="https://github.com/MarcosBentivegna/reels-autopublish" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-
-      <article class="card proj proj--half proj--dark" data-reveal style="--d:.08s">
-        <div class="proj__media">
-          <div class="oss">
-            <svg class="icon--fill" aria-hidden="true"><use href="#i-github"/></svg>
-            <b>Open source</b>
-            <span class="chip chip--orange">MIT License</span>
-          </div>
-        </div>
-        <div class="proj__body">
-          <div class="proj__head"><h3>Tauri + n8n Starter</h3><span class="chip chip--tint">Template</span></div>
-          <p data-i18n="proj.tauri">Plantilla de app de escritorio que integra Tauri (Rust) con n8n para ejecutar automatizaciones en local, con los flujos reflejados en un frontend React.</p>
-          <div class="proj__foot">
-            <ul class="tags"><li>Tauri / Rust</li><li>React</li><li>TypeScript</li><li>n8n</li><li>Docker</li></ul>
-            <a class="link proj__stretch" href="https://github.com/MarcosBentivegna" target="_blank" rel="noopener"><span data-i18n="proj.gh">Ver en GitHub</span><svg class="icon"><use href="#i-arrow-up-right"/></svg></a>
-          </div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<div class="marquee marquee--ink" aria-hidden="true">
-  <div class="marquee__track">
-    <div class="marquee__group"><span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>C#</span><i></i><span>C++</span><i></i><span>Java</span><i></i><span>Go</span><i></i><span>SQL</span><i></i><span>React</span><i></i><span>Next.js</span><i></i><span>Vue.js</span><i></i><span>Angular</span><i></i><span>Tauri</span><i></i><span>PostgreSQL</span><i></i><span>Cloudflare</span><i></i><span>Linux</span><i></i></div>
-    <div class="marquee__group"><span>JavaScript</span><i></i><span>TypeScript</span><i></i><span>C#</span><i></i><span>C++</span><i></i><span>Java</span><i></i><span>Go</span><i></i><span>SQL</span><i></i><span>React</span><i></i><span>Next.js</span><i></i><span>Vue.js</span><i></i><span>Angular</span><i></i><span>Tauri</span><i></i><span>PostgreSQL</span><i></i><span>Cloudflare</span><i></i><span>Linux</span><i></i></div>
-  </div>
-</div>
-
-<!-- ═════════════ STACK ═════════════ -->
+<!-- ═════════ STACK ═════════ -->
 <section class="section" id="stack" aria-labelledby="stack-title">
   <div class="wrap">
-    <header class="section-head" data-reveal>
-      <h2 id="stack-title">Stack<span class="dot">.</span></h2>
+    <header class="sec-head">
+      <h2 id="stack-title">Stack</h2>
       <p data-i18n="stack.lead">Las herramientas con las que construyo cada día, de la base de datos al agente de voz.</p>
     </header>
 
-    <div class="spec" data-reveal>
-      <div class="spec__row spec__row--hot">
+    <div class="stack">
+      <div class="stack__ai">
         <h3 data-i18n="stack.ai">IA y automatización</h3>
-        <ul class="tags"><li>Owtli Runner</li><li>n8n</li><li>Playwright</li><li data-i18n="stack.local">LLMs (API y self-hosted)</li><li>RAG</li><li>AI Agents</li><li>NL → SQL</li><li>DeepSeek</li><li>WhatsApp Business API</li><li>Baileys</li><li>Vapi (Voice AI)</li><li>Twilio</li><li>Stripe</li></ul>
+        <ul><li>Owtli Runner</li><li>n8n</li><li>Playwright</li><li data-i18n="stack.local">LLMs (API y self-hosted)</li><li>RAG</li><li>AI Agents</li><li>NL → SQL</li><li>DeepSeek</li><li>WhatsApp Business API</li><li>Baileys</li><li>Vapi (Voice AI)</li><li>Twilio</li><li>Stripe</li></ul>
       </div>
-      <div class="spec__row">
-        <h3 data-i18n="stack.langs">Lenguajes</h3>
-        <ul class="tags"><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>C#</li><li>C++</li><li>Java</li><li>Go</li><li>SQL</li></ul>
-      </div>
-      <div class="spec__row">
-        <h3>Frameworks</h3>
-        <ul class="tags"><li>React</li><li>Next.js</li><li>Vue.js</li><li>Angular</li><li>Node.js</li><li>FastAPI</li><li>Tauri (Rust)</li></ul>
-      </div>
-      <div class="spec__row">
-        <h3 data-i18n="stack.data">Datos y BaaS</h3>
-        <ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>Firebase</li><li>Pocketbase</li></ul>
-      </div>
-      <div class="spec__row">
-        <h3 data-i18n="stack.devops">DevOps y deploy</h3>
-        <ul class="tags"><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li><li>Cloudflare Workers</li><li>Cloudflare Pages</li><li>Vercel</li><li>Linux</li><li>FreeBSD</li><li>Windows Server</li></ul>
-      </div>
-      <div class="spec__row">
-        <h3 data-i18n="stack.env">Entornos y métodos</h3>
-        <ul class="tags"><li>Cursor</li><li>VS Code</li><li>Visual Studio</li><li>IntelliJ</li><li>SCRUM</li></ul>
-      </div>
-      <div class="spec__row">
-        <h3 data-i18n="stack.lang">Idiomas</h3>
-        <ul class="langs">
-          <li><span data-i18n="l.es">Español</span><small data-i18n="l.native">Nativo</small></li>
-          <li><span data-i18n="l.ca">Catalán</span><small data-i18n="l.adv">Avanzado</small></li>
-          <li><span data-i18n="l.en">Inglés</span><small data-i18n="l.basic">Básico</small></li>
-        </ul>
+      <div><h3 data-i18n="stack.langs">Lenguajes</h3><ul><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>C#</li><li>C++</li><li>Java</li><li>Go</li><li>SQL</li></ul></div>
+      <div><h3>Frameworks</h3><ul><li>React</li><li>Next.js</li><li>Vue.js</li><li>Angular</li><li>Node.js</li><li>FastAPI</li><li>Tauri (Rust)</li></ul></div>
+      <div><h3 data-i18n="stack.data">Datos y BaaS</h3><ul><li>PostgreSQL</li><li>Supabase</li><li>Firebase</li><li>Pocketbase</li></ul></div>
+      <div><h3 data-i18n="stack.devops">DevOps y deploy</h3><ul><li>Docker</li><li>GitHub Actions</li><li>CI/CD</li><li>Cloudflare Workers</li><li>Cloudflare Pages</li><li>Vercel</li><li>Linux</li><li>FreeBSD</li><li>Windows Server</li></ul></div>
+      <div><h3 data-i18n="stack.env">Entornos y métodos</h3><ul><li>Cursor</li><li>VS Code</li><li>Visual Studio</li><li>IntelliJ</li><li>SCRUM</li></ul></div>
+      <div><h3 data-i18n="stack.lang">Idiomas</h3>
+        <ul class="langs"><li><span data-i18n="l.es">Español</span><small data-i18n="l.native">Nativo</small></li><li><span data-i18n="l.ca">Catalán</span><small data-i18n="l.adv">Avanzado</small></li><li><span data-i18n="l.en">Inglés</span><small data-i18n="l.basic">Básico</small></li></ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═════════════ CONTACTO ═════════════ -->
-<section class="section section--blue on-blue" id="contacto" aria-labelledby="contact-title" style="border-bottom:0">
-  <div class="wrap contact">
-    <div data-reveal>
+<div class="fade fade--up" aria-hidden="true"></div>
+<!-- ═════════ CONTACTO ═════════ -->
+<section class="contact on-blue" id="contacto" aria-labelledby="contact-title">
+  <div class="wrap contact__in">
+    <div>
       <h2 id="contact-title" data-i18n="contact.title" data-html>¿Habla&shy;mos<span>?</span></h2>
       <p class="contact__desc" data-i18n="contact.desc">Abierto a nuevas oportunidades, proyectos freelance y colaboraciones. Si tienes un proceso que automatizar o quieres llevar IA a tu empresa, escríbeme.</p>
       <div class="mailbox">
         <a href="mailto:marcosbentivegna@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>marcosbentivegna@gmail.com</a>
-        <button type="button" id="copy-btn" data-copy="marcosbentivegna@gmail.com">
-          <svg class="icon"><use href="#i-copy"/></svg><span data-i18n="copy">Copiar</span>
-        </button>
+        <button type="button" id="copy-btn" data-copy="marcosbentivegna@gmail.com"><svg class="icon"><use href="#i-copy"/></svg><span data-i18n="copy">Copiar</span></button>
       </div>
     </div>
 
-    <ul class="contact__list" data-reveal style="--d:.08s">
-      <li><a class="cl" href="tel:+34663917454">
-        <span class="cl__ic"><svg class="icon"><use href="#i-phone"/></svg></span>
-        <span class="cl__txt"><small data-i18n="c.phone">Teléfono</small><b>+34 663 917 454</b></span>
-        <svg class="icon"><use href="#i-arrow-up-right"/></svg>
-      </a></li>
-      <li><a class="cl cl--orange" href="https://www.linkedin.com/in/marcosbentivegna" target="_blank" rel="noopener">
+    <ul class="clist">
+      <li><a class="cl" href="https://www.linkedin.com/in/marcosbentivegna" target="_blank" rel="noopener">
         <span class="cl__ic"><svg class="icon icon--fill"><use href="#i-linkedin"/></svg></span>
-        <span class="cl__txt"><small>LinkedIn</small><b>in/marcosbentivegna</b></span>
-        <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+        <span><small>LinkedIn</small><b>in/marcosbentivegna</b></span>
+        <svg class="icon"><use href="#i-up-right"/></svg>
       </a></li>
       <li><a class="cl" href="https://github.com/MarcosBentivegna" target="_blank" rel="noopener">
         <span class="cl__ic"><svg class="icon icon--fill"><use href="#i-github"/></svg></span>
-        <span class="cl__txt"><small>GitHub</small><b>MarcosBentivegna</b></span>
-        <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+        <span><small>GitHub</small><b>MarcosBentivegna</b></span>
+        <svg class="icon"><use href="#i-up-right"/></svg>
       </a></li>
       <li><a class="cl" href="uploads/cv-marcos-bentivegna.pdf" download="CV_Marcos_Bentivegna.pdf">
         <span class="cl__ic"><svg class="icon"><use href="#i-download"/></svg></span>
-        <span class="cl__txt"><small>CV · PDF</small><b data-i18n="c.cv">Descargar currículum</b></span>
-        <svg class="icon"><use href="#i-arrow-up-right"/></svg>
+        <span><small data-i18n="c.cvk">CV en PDF</small><b data-i18n="c.cv">Descargar currículum</b></span>
+        <svg class="icon"><use href="#i-up-right"/></svg>
+      </a></li>
+      <li><a class="cl" href="tel:+34663917454">
+        <span class="cl__ic"><svg class="icon"><use href="#i-phone"/></svg></span>
+        <span><small data-i18n="c.phone">Teléfono</small><b>+34 663 917 454</b></span>
+        <svg class="icon"><use href="#i-up-right"/></svg>
       </a></li>
     </ul>
   </div>
@@ -930,7 +693,7 @@
       <a href="https://www.linkedin.com/in/marcosbentivegna" target="_blank" rel="noopener">LinkedIn</a>
       <a href="mailto:marcosbentivegna@gmail.com">Email</a>
     </nav>
-    <span>© <span id="year">2026</span> Marcos Bentivegna Adrián · Alicante</span>
+    <span>© <span id="year">2026</span> Marcos Bentivegna Adrián, Alicante</span>
   </div>
 </footer>
 
@@ -947,61 +710,59 @@
     'skip': 'Skip to content',
     'nav.exp': 'Experience', 'nav.proj': 'Projects', 'nav.stack': 'Stack', 'nav.contact': 'Contact',
     'hero.status': 'Open to projects and collaborations',
-    'hero.chip2': 'AI & automation', 'hero.chip3': 'Software engineer',
-    'hero.bio': 'Founder of <strong>Owtli</strong>. I build <strong>Owtli Impulsa</strong>, a SaaS where companies create automations by talking to an AI, and <strong>Owtli Acta</strong>, the diagnostic and plan to comply with the EU AI Act.',
+    'hero.role': 'AI-native Product Engineer and founder of Owtli',
+    'hero.bio': 'I build <strong>Owtli Impulsa</strong>, a SaaS where companies create automations by talking to an AI, and <strong>Owtli Acta</strong>, the diagnostic and plan to comply with the EU AI Act. Software engineer, based in Alicante.',
     'hero.cta1': 'View projects', 'hero.cta2': 'Download CV', 'hero.cta3': 'Get in touch',
-    'hero.sticker': 'Founder · Owtli',
-    'fact.now': 'Now', 'fact.now.v': 'Building Owtli', 'fact.base': 'Based in', 'fact.edu': 'Education', 'fact.edu.v': 'Computer Eng. · UA',
-    'exp.title': 'Experience',
-    'exp.lead': 'From co-founding a startup to building my own: architecture, product and clients, all at once.',
-    'now': 'Current',
-    'exp.owtli.when': 'Feb 2026 – now',
-    'exp.owtli.role': 'Founder & full stack developer',
-    'exp.owtli.b1': 'Own startup', 'exp.owtli.b2': 'AI · Automation',
-    'exp.owtli.p1': 'I founded <strong>Owtli</strong> after fully acquiring Mimetria and refocusing it on <strong>AI solutions for companies</strong>, with data privacy as a priority.',
-    'exp.owtli.p2': 'I launched <strong>Owtli Impulsa</strong> (in production, v3.32): automations created through conversation, running on <strong>Owtli Runner</strong>, an in-house engine I designed to replace n8n.',
-    'exp.owtli.p5': 'I built <strong>Owtli Acta</strong> (in production), the entry product for the EU AI Act: a free diagnostic and a paid plan with inventory, usage policy, training and an evidence dossier.',
-    'exp.owtli.p3': 'I own the <strong>technical architecture</strong>, the product and client relations, while finishing my Computer Engineering degree.',
-    'exp.mim.evo': '→ became Owtli',
-    'exp.mim.role': 'Co-founder & full stack developer · Alicante',
-    'exp.mim.p1': 'I co-founded Mimetria with two partners to <strong>unify CRMs, databases and corporate tools</strong> for mid-size and large companies, with <strong>Google Workspace</strong> and <strong>Google Cloud Admin Console</strong> deployments.',
-    'exp.mim.p2': 'I built <strong>EneccDubai</strong>, our first real client, plus the company landing with an admin panel for projects and an SEO-focused blog.',
-    'exp.mim.p3': 'In February 2026, when my partners decided not to continue, <strong>I acquired the project</strong> and relaunched it as Owtli.',
-    'exp.khr.role': 'Personal project · closed',
-    'exp.khr.p1': '<strong>AI</strong>-powered SaaS that turned WhatsApp and Instagram DMs into bookings for local businesses, through the <strong>WhatsApp Business API</strong> (Baileys), with automatic confirmations and reminders.',
-    'exp.ua.role': 'BSc in Computer Engineering',
-    'exp.ua.b1': 'Major: Software Engineering',
-    'exp.ua.p1': 'Software Engineering track (2025–2026): <strong>architecture</strong>, distributed systems, agile methods, quality and requirements engineering.',
-    'exp.ua.p2': '<strong>Leadership</strong> roles in degree projects, applying <strong>SCRUM</strong> and coordinating development teams.',
+    'hero.cap': 'AI-generated image',
+    'b.impulsa': 'AI automations, v3.32', 'b.acta': 'EU AI Act, since Oct 2026', 'b.enecc': 'Website with the Airbnb API', 'b.sp': 'AI skills in your browser',
+    'tag.prod': 'In production', 'tag.oss': 'Open source', 'tag.community': 'Community', 'tag.archived': 'Archived', 'tag.template': 'Template, MIT license',
     'proj.title': 'Projects',
     'proj.lead': 'Products in production, real clients and some open source.',
-    'tag.active': 'Active', 'tag.prod': 'In production', 'tag.personal': 'Personal',
-    'proj.impulsa.short': 'Automation SaaS for businesses: you describe what you need and the automation takes shape <strong>by talking to an AI assistant</strong> that builds it, test-runs it and repairs it. It runs on <strong>Owtli Runner</strong>, an in-house engine that replaced n8n.',
     'f.plans': 'Plans', 'f.ext': 'Extension', 'f.since': 'Since', 'f.since.acta': 'Oct 2026',
     'proj.acta': 'Free <strong>EU AI Act</strong> diagnostic for SMEs and a paid Cumple plan: risk and inventory for every tool, usage policy, art. 4 training and an evidence dossier, with AI and payments built in.',
     'proj.acta.p1': '<strong>Free diagnostic</strong> with a report: an inventory of the team’s AI tools and the risk of each one.',
     'proj.acta.p2': '<strong>Acta Guarda</strong>, a Chrome and Edge extension: it warns when personal data is pasted into AI sites and swaps it for placeholders that are restored in the reply.',
     'proj.acta.p3': 'Subscription with a usage policy, <strong>art. 4 training</strong> and an evidence dossier, with Stripe payments and automatic data purging.',
+    'proj.impulsa.short': 'Automation SaaS for businesses: you describe what you need and the automation takes shape <strong>by talking to an AI assistant</strong> that builds it, test-runs it and repairs it. It runs on <strong>Owtli Runner</strong>, an in-house engine that replaced n8n.',
+    'proj.skillpocket': 'Chrome extension that keeps your AI skills in a local library and inserts them into ChatGPT, Claude and Gemini. <strong>SKILL.md</strong> parser, variables, search, local suggestions and one adapter per site. No server, account or telemetry.',
     'proj.vive': 'Community of people who <strong>code with AI</strong>: in-person meetups in Alicante and Valencia plus online sessions. An Astro site with a Discord bot, newsletter and content automation, on <strong>Cloudflare and Supabase</strong>.',
-    'tag.community': 'Community',
-    'tag.oss': 'Open source',
-    'proj.skillpocket': 'Chrome extension that keeps your AI skills in a local library and inserts them into ChatGPT, Claude and Gemini. SKILL.md parser, variables, search, local suggestions and one adapter per site. No server, account or telemetry.',
     'proj.enecc': 'Website for a Dubai real estate agency with the Airbnb API built in: properties, availability and bookings synced in one place.',
-    'tag.archived': 'Archived',
     'proj.cyo': 'Philosophy account on Instagram, TikTok and YouTube with daily posting <strong>automated end to end</strong>: AI generation, rendering, scheduling and cleanup, with preflight checks before every batch. <strong>11.1K followers</strong> and <strong>621,789 views in 90 days</strong>. The reusable modules are open source.',
     'proj.tauri': 'Desktop app template that pairs Tauri (Rust) with n8n to run automations locally, with workflows reflected in a React frontend.',
     'proj.view': 'View project', 'proj.gh': 'View on GitHub',
+    'exp.title': 'Experience',
+    'exp.lead': 'From co-founding a startup to building my own: architecture, product and clients, all at once.',
+    'now': 'Current',
+    'exp.owtli.when': 'Feb 2026 to now',
+    'exp.owtli.role': 'Founder & full stack developer',
+    'exp.owtli.p1': 'I founded <strong>Owtli</strong> after fully acquiring Mimetria and refocusing it on <strong>AI solutions for companies</strong>, with data privacy as a priority.',
+    'exp.owtli.p2': 'I launched <strong>Owtli Impulsa</strong> (in production, v3.32): automations created through conversation, running on <strong>Owtli Runner</strong>, an in-house engine I designed to replace n8n.',
+    'exp.owtli.p5': 'I built <strong>Owtli Acta</strong> (in production), the entry product for the EU AI Act: a free diagnostic and a paid plan with inventory, usage policy, training and an evidence dossier.',
+    'exp.owtli.p3': 'I own the <strong>technical architecture</strong>, the product and client relations, while finishing my Computer Engineering degree.',
+    'exp.mim.when': 'Nov 2025 to Feb 2026',
+    'exp.mim.evo': 'became Owtli',
+    'exp.mim.role': 'Co-founder & full stack developer, Alicante',
+    'exp.mim.p1': 'I co-founded Mimetria with two partners to <strong>unify CRMs, databases and corporate tools</strong> for mid-size and large companies, with <strong>Google Workspace</strong> and <strong>Google Cloud Admin Console</strong> deployments.',
+    'exp.mim.p2': 'I built <strong>EneccDubai</strong>, our first real client, plus the company landing with an admin panel for projects and an SEO-focused blog.',
+    'exp.mim.p3': 'In February 2026, when my partners decided not to continue, <strong>I acquired the project</strong> and relaunched it as Owtli.',
+    'exp.khr.when': 'Jun to Sep 2025',
+    'exp.khr.role': 'Personal project, closed',
+    'exp.khr.p1': '<strong>AI</strong>-powered SaaS that turned WhatsApp and Instagram DMs into bookings for local businesses, through the <strong>WhatsApp Business API</strong> (Baileys), with automatic confirmations and reminders.',
+    'exp.ua.when': '2022 to 2027',
+    'exp.ua.role': 'BSc in Computer Engineering, Software Engineering major',
+    'exp.ua.p1': 'Software Engineering track (2025 to 2026): <strong>architecture</strong>, distributed systems, agile methods, quality and requirements engineering.',
+    'exp.ua.p2': '<strong>Leadership</strong> roles in degree projects, applying <strong>SCRUM</strong> and coordinating development teams.',
     'stack.lead': 'The tools I build with every day, from the database to the voice agent.',
     'stack.ai': 'AI & automation', 'stack.local': 'LLMs (API & self-hosted)', 'stack.langs': 'Languages',
     'stack.data': 'Data & BaaS', 'stack.devops': 'DevOps & deploy', 'stack.env': 'Tools & methods', 'stack.lang': 'Languages spoken',
     'l.es': 'Spanish', 'l.ca': 'Catalan', 'l.en': 'English', 'l.native': 'Native', 'l.adv': 'Advanced', 'l.basic': 'Basic',
     'contact.title': 'Let’s talk<span>?</span>',
     'contact.desc': 'Open to new opportunities, freelance projects and collaborations. If you have a process to automate or want to bring AI into your company, write to me.',
-    'copy': 'Copy', 'copied': 'Copied', 'c.phone': 'Phone', 'c.cv': 'Download résumé'
+    'copy': 'Copy', 'copied': 'Copied', 'c.phone': 'Phone', 'c.cv': 'Download résumé', 'c.cvk': 'Résumé PDF'
   };
   var ES = {};
   var i18nEls = document.querySelectorAll('[data-i18n]');
-  i18nEls.forEach(function (el) { ES[el.dataset.i18n] = el.innerHTML; });
+  i18nEls.forEach(function (el) { if (!(el.dataset.i18n in ES)) ES[el.dataset.i18n] = el.innerHTML; });
   ES.copied = 'Copiado';
   var lang = 'es';
 
@@ -1037,61 +798,47 @@
     else swap();
   });
 
-  /* ── Menú móvil ── */
-  var nav = document.getElementById('nav');
-  var menuBtn = document.getElementById('menu-btn');
-  function setMenu(open) {
-    nav.classList.toggle('is-open', open);
-    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    menuBtn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
-    document.body.style.overflow = open ? 'hidden' : '';
-  }
-  menuBtn.addEventListener('click', function () { setMenu(!nav.classList.contains('is-open')); });
-  document.querySelectorAll('#nav-links a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); menuBtn.focus(); } });
-  matchMedia('(min-width: 921px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
+  /* ── Navbar fija: se oscurece al bajar, marca la sección activa y muestra el progreso ── */
+  var bar = document.getElementById('topbar');
+  var links = [].slice.call(document.querySelectorAll('.nav__links a[href^="#"]'));
+  var spy = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var tls = [].slice.call(document.querySelectorAll('.tl'));
+  var ticking = false;
 
-  /* ── Enlace activo en el nav ── */
-  var links = {};
-  document.querySelectorAll('.nav__link[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-  var spy = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      var a = links[e.target.id];
-      if (a && e.isIntersecting) {
-        Object.keys(links).forEach(function (k) { links[k].removeAttribute('aria-current'); });
-        a.setAttribute('aria-current', 'true');
-      }
+  function update() {
+    ticking = false;
+    var y = window.scrollY || root.scrollTop;
+    var max = Math.max(1, root.scrollHeight - innerHeight);
+    bar.classList.toggle('is-solid', y > 40);
+    bar.style.setProperty('--sp', Math.min(1, y / max).toFixed(4));
+
+    var cur = -1, line = 120;
+    spy.forEach(function (el, i) { if (el && el.getBoundingClientRect().top <= line) cur = i; });
+    links.forEach(function (a, i) { if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+
+    /* Línea de tiempo: se rellena hasta un punto situado un poco por debajo del centro */
+    var mid = innerHeight * 0.55;
+    tls.forEach(function (li) {
+      var r = li.getBoundingClientRect();
+      var p = Math.max(0, Math.min(1, (mid - r.top - 6) / Math.max(1, r.height)));
+      li.querySelector('.tl__body').style.setProperty('--p', p.toFixed(4));
+      li.classList.toggle('is-reached', mid - r.top > 6);
     });
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  ['experiencia', 'proyectos', 'stack', 'contacto'].forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  update();
 
-  /* ── Reveal al hacer scroll ── */
-  var revealEls = document.querySelectorAll('[data-reveal]');
+  /* ── Entrada suave de cada bloque al llegar a la pantalla ── */
+  var rv = document.querySelectorAll('.sec-head, .feature, .piece, .tl, .stack > *, .contact__in > *, .board__item');
+  [].forEach.call(rv, function (el) { el.classList.add('rv'); });
   if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
-    }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add('is-in'); });
-  }
-
-  /* ── Nombre: scramble único al cargar ── */
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    var chars = 'ABCDEFGHIJKLNOPRSTUVXYZ';
-    (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () { document.querySelectorAll('.hero__name > span').forEach(function (el, idx) {
-      var final = el.textContent, start = null, dur = 900 + idx * 300;
-      el.style.minWidth = el.offsetWidth + 'px';
-      function frame(ts) {
-        if (!start) start = ts;
-        var p = Math.min((ts - start) / dur, 1), shown = Math.floor(p * final.length), out = '';
-        for (var i = 0; i < final.length; i++) out += i < shown ? final[i] : chars[(Math.random() * chars.length) | 0];
-        el.textContent = out;
-        if (p < 1) requestAnimationFrame(frame); else el.textContent = final;
-      }
-      setTimeout(function () { requestAnimationFrame(frame); }, 150 + idx * 150);
-    }); });
-  }
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    [].forEach.call(rv, function (el) { io.observe(el); });
+  } else { [].forEach.call(rv, function (el) { el.classList.add('in'); }); }
 
   /* ── Copiar email ── */
   var copyBtn = document.getElementById('copy-btn');

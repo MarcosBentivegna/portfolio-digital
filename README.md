@@ -2,7 +2,7 @@
 
 Portfolio personal de **Marcos Bentivegna** — Full Stack Developer y fundador de [Owtli](https://github.com/MarcosBentivegna).
 
-Sitio estático con estética **neobrutalista** (azul y naranja), una sola página con secciones de experiencia, proyectos, skills y contacto.
+Sitio estático en azul y naranja, una sola página con proyectos, experiencia, stack y contacto. Navbar fija con sección activa y barra de progreso, línea de tiempo que se rellena al hacer scroll y fondo continuo con degradados entre secciones.
 
 ## Vista previa
 
@@ -27,7 +27,7 @@ Luego visita `http://localhost:5173`
 
 - HTML semántico + CSS con tokens (tema claro/oscuro) + JS vanilla
 - i18n ES/EN sin dependencias
-- Google Fonts: Syne, Space Grotesk, JetBrains Mono
+- Google Fonts: Bricolage Grotesque, Instrument Sans, JetBrains Mono
 
 ## Contacto
 
