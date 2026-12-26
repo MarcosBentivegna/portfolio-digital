@@ -266,6 +266,13 @@
   .piece p { color: var(--ink-2); font-size: 16px; line-height: 1.65; }
   .piece .tags { margin-top: auto; }
   .piece .links { margin-top: 0; }
+  @media (min-width: 800px) {
+    .piece--wide { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: 1fr auto auto auto 1fr; column-gap: clamp(24px, 4vw, 56px); }
+    .piece--wide .media { grid-row: 1 / -1; align-self: center; }
+    .piece--wide > :not(.media) { grid-column: 2; }
+    .piece--wide h3 { align-self: end; }
+    .piece--wide .links { align-self: start; }
+  }
   .piece--text { grid-column: 1 / -1; padding-top: clamp(28px, 4vw, 40px); border-top: 1px solid var(--rule); flex-direction: row; align-items: baseline; gap: 12px 40px; flex-wrap: wrap; justify-content: space-between; }
   .piece--text > div:first-child { flex: 1 1 380px; display: flex; flex-direction: column; gap: 10px; }
   .piece--text > div:last-child { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; flex: 0 1 auto; }
@@ -520,14 +527,6 @@
       </article>
 
       <article class="piece">
-        <a class="media" href="https://vivecodea.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/vivecodea.jpg" alt="" width="1600" height="900" loading="lazy"></a>
-        <h3>ViveCodea <small data-i18n="tag.community">Comunidad</small></h3>
-        <p data-i18n="proj.vive" data-html>Comunidad de gente que <strong>programa con IA</strong>: quedadas presenciales en Alicante y Valencia y sesiones online. Web con Astro, bot de Discord, newsletter y automatización de contenido, sobre <strong>Cloudflare y Supabase</strong>.</p>
-        <ul class="tags"><li>Astro</li><li>Tailwind</li><li>Cloudflare</li><li>Supabase</li><li>Discord</li><li>Node.js</li></ul>
-        <div class="links"><a class="link" href="https://vivecodea.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
-      </article>
-
-      <article class="piece">
         <a class="media" href="https://www.eneccdubai.com/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/enecc.jpg" alt="" width="1400" height="764" loading="lazy"></a>
         <h3>EneccDubai <small data-i18n="tag.prod">En producción</small></h3>
         <p data-i18n="proj.enecc">Web para una inmobiliaria de Dubái con la API de Airbnb integrada: sincroniza propiedades, disponibilidad y reservas en un solo sitio.</p>
@@ -535,7 +534,7 @@
         <div class="links"><a class="link" href="https://www.eneccdubai.com/" target="_blank" rel="noopener"><span data-i18n="proj.view">Ver proyecto</span><svg class="icon"><use href="#i-up-right"/></svg></a></div>
       </article>
 
-      <article class="piece">
+      <article class="piece piece--wide">
         <a class="media" href="https://github.com/MarcosBentivegna/reels-autopublish" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="uploads/opt/cienagayoro.jpg" alt="" width="1080" height="560" loading="lazy"></a>
         <h3>Ciénaga y Oro <small data-i18n="tag.archived">Archivado</small></h3>
         <p data-i18n="proj.cyo" data-html>Cuenta de filosofía en Instagram, TikTok y YouTube con publicación diaria <strong>automatizada de punta a punta</strong>: generación con IA, montaje, programación y limpieza, con comprobaciones previas a cada lote. <strong>11,1K seguidores</strong> y <strong>621.789 visualizaciones en 90 días</strong>. Los módulos reutilizables son código abierto.</p>
@@ -715,7 +714,7 @@
     'hero.cta1': 'View projects', 'hero.cta2': 'Download CV', 'hero.cta3': 'Get in touch',
     'hero.cap': 'AI-generated image',
     'b.owtli': 'AI and the AI Act for SMEs', 'b.guarda': 'Chrome and Edge extension', 'b.enecc': 'Website with the Airbnb API', 'b.sp': 'AI skills in your browser',
-    'tag.prod': 'In production', 'tag.paused': 'Paused', 'tag.oss': 'Open source', 'tag.community': 'Community', 'tag.archived': 'Archived', 'tag.template': 'Template, MIT license',
+    'tag.prod': 'In production', 'tag.paused': 'Paused', 'tag.oss': 'Open source', 'tag.archived': 'Archived', 'tag.template': 'Template, MIT license',
     'proj.title': 'Projects',
     'proj.lead': 'Products in production, real clients and some open source.',
     'f.plans': 'Plans', 'f.ext': 'Extension', 'f.since': 'Since', 'f.since.acta': 'Oct 2026',
@@ -725,7 +724,6 @@
     'proj.acta.p3': 'Subscription with a usage policy, <strong>art. 4 training</strong> and an evidence dossier, with Stripe payments and automatic data purging.',
     'proj.impulsa.short': 'Automation SaaS for businesses: you describe what you need and the automation takes shape <strong>by talking to an AI assistant</strong> that builds it, test-runs it and repairs it. It runs on <strong>Owtli Runner</strong>, an in-house engine that replaced n8n.',
     'proj.skillpocket': 'Chrome extension that keeps your AI skills in a local library and inserts them into ChatGPT, Claude and Gemini. <strong>SKILL.md</strong> parser, variables, search, local suggestions and one adapter per site. No server, account or telemetry.',
-    'proj.vive': 'Community of people who <strong>code with AI</strong>: in-person meetups in Alicante and Valencia plus online sessions. An Astro site with a Discord bot, newsletter and content automation, on <strong>Cloudflare and Supabase</strong>.',
     'proj.enecc': 'Website for a Dubai real estate agency with the Airbnb API built in: properties, availability and bookings synced in one place.',
     'proj.cyo': 'Philosophy account on Instagram, TikTok and YouTube with daily posting <strong>automated end to end</strong>: AI generation, rendering, scheduling and cleanup, with preflight checks before every batch. <strong>11.1K followers</strong> and <strong>621,789 views in 90 days</strong>. The reusable modules are open source.',
     'proj.tauri': 'Desktop app built with Tauri 2 (Rust) and React for local n8n automations: live status, webhook execution and credentials kept out of the webview. Version 1.0.0 released for macOS and Linux.',
